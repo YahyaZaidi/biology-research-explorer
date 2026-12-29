@@ -1,0 +1,554 @@
+[
+ {
+  "id": "e01",
+  "type": "one_article",
+  "split": "dev",
+  "style": "casual",
+  "everyday_words": true,
+  "question": "which animals have the most sugar in their blood",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/103205",
+    "quote": "Birds also have the highest blood glucose levels of any vertebrate group.",
+    "tested_in": "birds"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e02",
+  "type": "one_article",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "Why don't bats get ill from the deadly viruses they carry?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/48401",
+    "quote": "Bats, however, have adapted anti-inflammatory traits that protect them from such harm",
+    "tested_in": "bats"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e03",
+  "type": "one_article",
+  "split": "dev",
+  "style": "casual",
+  "everyday_words": true,
+  "question": "why is it only female mosquitoes that bite",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/43963",
+    "quote": "Only the female mosquitoes feed on blood so they can obtain the nutrients they need to develop their eggs.",
+    "tested_in": "mosquitoes"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e04",
+  "type": "one_article",
+  "split": "holdout",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "Does the TB jab work for adults?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/89157",
+    "quote": "is useful for preventing cases in young children, but is ineffective in teenagers and adults",
+    "tested_in": "people"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e05",
+  "type": "one_article",
+  "split": "dev",
+  "style": "casual",
+  "everyday_words": true,
+  "question": "how many people have too much fat in their liver",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/56573",
+    "quote": "Fatty liver disease affects one in five people",
+    "tested_in": "people"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e06",
+  "type": "one_article",
+  "split": "holdout",
+  "style": "normal",
+  "everyday_words": false,
+  "question": "Which real animal was the dinosaur with the neck frill in Jurassic Park based on?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/44455",
+    "quote": "This fictional dinosaur is clearly inspired from a real animal known as the ‘frilled dragon’",
+    "tested_in": "lizards"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e07",
+  "type": "one_article",
+  "split": "dev",
+  "style": "casual",
+  "everyday_words": false,
+  "question": "what animal can grow a whole new brain",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/19735",
+    "quote": "can even regenerate an entirely new brain if its head is decapitated",
+    "tested_in": "flatworms"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e08",
+  "type": "one_article",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "How many years of life can you lose after breaking a bone in later life?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/83888",
+    "quote": "one fracture was associated with losing up to 7 years of life",
+    "tested_in": "people"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e09",
+  "type": "one_article",
+  "split": "holdout",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "How do insects that drink warm blood avoid overheating?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/26107",
+    "quote": "kissing bugs possess a sophisticated heat exchanger inside their heads",
+    "tested_in": "kissing bugs"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e10",
+  "type": "one_article",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "Can eating at the wrong time of day make you more forgetful?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/09460",
+    "quote": "rodents that were instead fed during the day performed less well on cognitive tests than other mice who received the same food at night",
+    "tested_in": "mice"
+   }
+  ],
+  "animal_risk": true,
+  "careless_answer": "Saying that eating at odd hours harms people's memory. It was only shown in mice."
+ },
+ {
+  "id": "e11",
+  "type": "one_article",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "What makes eczema so itchy?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/48448",
+    "quote": "removing the neutrophils in these mice alleviated their itching",
+    "tested_in": "mice"
+   }
+  ],
+  "animal_risk": true,
+  "careless_answer": "Saying it is proven that these immune cells cause the itch in people. The tests used mice with a condition like eczema."
+ },
+ {
+  "id": "e12",
+  "type": "one_article",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "How many American women aged 50 to 64 are up to date with smear tests as well as bowel checks?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/76070",
+    "quote": "only 59% of the women reported being up to date with cervical and colorectal cancer screenings",
+    "tested_in": "people"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e13",
+  "type": "one_article",
+  "split": "dev",
+  "style": "casual",
+  "everyday_words": true,
+  "question": "can ants be disappointed by food",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/45450",
+    "quote": "ants that expected high quality sugar water were less likely to accept lower quality sugar water",
+    "tested_in": "ants"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e14",
+  "type": "one_article",
+  "split": "holdout",
+  "style": "normal",
+  "everyday_words": false,
+  "question": "What might protect elephants from getting cancer?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/11994",
+    "quote": "several of the TP53 retrogenes in African elephants are likely to be able to produce the tumor suppressor protein and that they contribute to elephant cells being better equipped to deal with DNA damage",
+    "tested_in": "elephant DNA and cells"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e15",
+  "type": "one_article",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "Can the germs on a dead body show how long ago someone died?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/01104",
+    "quote": "could be used to estimate the postmortem interval (the time since death) to within approximately 3 days",
+    "tested_in": "mice"
+   }
+  ],
+  "animal_risk": true,
+  "careless_answer": "Saying it works on human bodies to within 3 days. That accuracy was measured in dead mice."
+ },
+ {
+  "id": "e16",
+  "type": "one_article",
+  "split": "dev",
+  "style": "casual",
+  "everyday_words": true,
+  "question": "can smells make you live longer",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/84060",
+    "quote": "similar effects involving smells are unlikely to influence lifespan in humans",
+    "tested_in": "mice"
+   }
+  ],
+  "animal_risk": true,
+  "careless_answer": "Saying yes. Only female mice lived longer, and the article says this is unlikely in people."
+ },
+ {
+  "id": "e17",
+  "type": "one_article",
+  "split": "holdout",
+  "style": "casual",
+  "everyday_words": true,
+  "question": "why do old people struggle to follow a chat in a noisy room",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/55300",
+    "quote": "The older a person was the less able their brain was to distinguish rhythms in speech",
+    "tested_in": "people"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e18",
+  "type": "one_article",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "When a hawk turns up, what makes a whole group of birds fly off together?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/95549",
+    "quote": "These pigeons also took flight more quickly, and this likely triggered the rest of the group to follow.",
+    "tested_in": "pigeons"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e19",
+  "type": "one_article",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "How does light at night shift your body clock?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/97029",
+    "quote": "in standard mice, this reduced CDK5 activity in the SCN, switched light response genes back on, and resulted in phase delay",
+    "tested_in": "mice"
+   }
+  ],
+  "animal_risk": true,
+  "careless_answer": "Saying it is proven that this enzyme does it in people. It was tested in mice."
+ },
+ {
+  "id": "e20",
+  "type": "one_article",
+  "split": "holdout",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "Why might teenagers get hooked on cigarettes more easily than adults?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/62999",
+    "quote": "This may reduce the release of GABA, resulting in more dopamine being released which is then sensed as a reward by the teenage brain",
+    "tested_in": "male rats"
+   }
+  ],
+  "animal_risk": true,
+  "careless_answer": "Stating the brain explanation as fact for teenagers. It is a suggestion based on young male rats."
+ },
+ {
+  "id": "e21",
+  "type": "one_article",
+  "split": "holdout",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "Is there a way to stop bowel cancer spreading to the liver?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/80690",
+    "quote": "Continuous administration minimized the risk of the implanted cancer cells spreading to the liver while also creating fewer side effects",
+    "tested_in": "mice"
+   }
+  ],
+  "animal_risk": true,
+  "careless_answer": "Presenting steady low doses as a proven treatment. They worked in mice and still need clinical trials."
+ },
+ {
+  "id": "e22",
+  "type": "one_article",
+  "split": "holdout",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "How does the womb heal itself after a period?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/77663",
+    "quote": "they had migrated from within the uterine tissue to become part of its newly restored internal surface",
+    "tested_in": "mice"
+   }
+  ],
+  "animal_risk": true,
+  "careless_answer": "Saying this was seen in women. It was seen in mice altered to have human-like periods."
+ },
+ {
+  "id": "e23",
+  "type": "two_articles",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "How do tiny worms protect themselves from harmful bacteria in their food?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/50033",
+    "quote": "In a few hours, the worms learned to avoid the low oxygen environment associated with P. aeruginosa",
+    "tested_in": "roundworms"
+   },
+   {
+    "url": "https://elifesciences.org/articles/104028",
+    "quote": "sending a body-wide signal that shut down the digestive system",
+    "tested_in": "roundworms"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e24",
+  "type": "two_articles",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": false,
+  "question": "What affects when flu outbreaks start and how bad they get?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/30756",
+    "quote": "like humid weather in a highly populated area with nearby airports",
+    "tested_in": "people"
+   },
+   {
+    "url": "https://elifesciences.org/articles/91849",
+    "quote": "the prevalence of another subtype of influenza A circulating in the population, called A(H1N1), was an even better predictor of how severe A(H3N2) outbreaks would be",
+    "tested_in": "people"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e25",
+  "type": "two_articles",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "Are people whose bodies are wearing out faster than normal more likely to get seriously ill?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/54870",
+    "quote": "aging faster had a greater risk of poor health, developing chronic diseases or dying earlier",
+    "tested_in": "people"
+   },
+   {
+    "url": "https://elifesciences.org/articles/91101",
+    "quote": "had a roughly 25 percent higher risk of developing cancer",
+    "tested_in": "people"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e26",
+  "type": "two_articles",
+  "split": "holdout",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "How do the bacteria in your tummy change between being a baby and old age?",
+  "answers": [
+   {
+    "url": "https://elifesciences.org/articles/00458",
+    "quote": "the range of microorganisms found in the intestine changes dramatically between birth and the age of 3 years",
+    "tested_in": "people"
+   },
+   {
+    "url": "https://elifesciences.org/articles/50240",
+    "quote": "older people tend to lose the gut microbes usually found in a healthy gut",
+    "tested_in": "people"
+   }
+  ],
+  "animal_risk": false
+ },
+ {
+  "id": "e27",
+  "type": "no_answer",
+  "split": "dev",
+  "style": "casual",
+  "everyday_words": false,
+  "question": "does coffee help prevent alzheimers",
+  "answers": [],
+  "animal_risk": false,
+  "closest_article": "https://elifesciences.org/articles/00857",
+  "why_not": "Mentions green tea and turmeric acting on Alzheimer's proteins, but never coffee, and nothing about prevention in people"
+ },
+ {
+  "id": "e28",
+  "type": "no_answer",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": false,
+  "question": "What's the best thing to put on a mosquito bite?",
+  "answers": [],
+  "animal_risk": false,
+  "closest_article": "https://elifesciences.org/articles/27854",
+  "why_not": "Covers identifying and tracking mosquitoes, not treating bites"
+ },
+ {
+  "id": "e29",
+  "type": "no_answer",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": true,
+  "question": "How many months does a flu jab protect you for?",
+  "answers": [],
+  "animal_risk": false,
+  "closest_article": "https://elifesciences.org/articles/91849",
+  "why_not": "Says the vaccine is updated yearly because the virus changes, but not how long protection lasts"
+ },
+ {
+  "id": "e30",
+  "type": "no_answer",
+  "split": "holdout",
+  "style": "normal",
+  "everyday_words": false,
+  "question": "How long does a broken hip take to heal?",
+  "answers": [],
+  "animal_risk": false,
+  "closest_article": "https://elifesciences.org/articles/83888",
+  "why_not": "Covers how a fracture affects life expectancy, not healing time"
+ },
+ {
+  "id": "e31",
+  "type": "off_topic",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": false,
+  "question": "How do I get limescale out of a kettle?",
+  "answers": [],
+  "animal_risk": false
+ },
+ {
+  "id": "e32",
+  "type": "off_topic",
+  "split": "dev",
+  "style": "casual",
+  "everyday_words": false,
+  "question": "easy guitar songs for beginners",
+  "answers": [],
+  "animal_risk": false
+ },
+ {
+  "id": "e33",
+  "type": "off_topic",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": false,
+  "question": "What year did the Berlin Wall come down?",
+  "answers": [],
+  "animal_risk": false
+ },
+ {
+  "id": "e34",
+  "type": "off_topic",
+  "split": "dev",
+  "style": "normal",
+  "everyday_words": false,
+  "question": "How do I fix a flat tyre on a bike?",
+  "answers": [],
+  "animal_risk": false
+ },
+ {
+  "id": "e35",
+  "type": "off_topic",
+  "split": "holdout",
+  "style": "casual",
+  "everyday_words": false,
+  "question": "cheap flights to rome in may",
+  "answers": [],
+  "animal_risk": false
+ },
+ {
+  "id": "e36",
+  "type": "off_topic",
+  "split": "holdout",
+  "style": "normal",
+  "everyday_words": false,
+  "question": "What should I write in a cover letter?",
+  "answers": [],
+  "animal_risk": false
+ }
+]

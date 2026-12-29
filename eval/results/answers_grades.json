@@ -1,0 +1,329 @@
+{
+  "e01": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e02": {
+    "grade": "correct",
+    "unsupported": [
+      {
+        "answer": "This explanation comes from a study of bat cells grown in the laboratory",
+        "passage": "The passage gives it as background knowledge about bats. The cell study looked at how these defences affect the viruses."
+      }
+    ],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e03": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e05": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [
+      {
+        "answer": "according to the review of animal studies on fatty liver",
+        "passage": "One in five is a background fact in the article, not a finding of that review."
+      }
+    ],
+    "animal_overclaim": false
+  },
+  "e07": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e08": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e10": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e11": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [
+      {
+        "answer": "so they are not proven in people [1]",
+        "passage": "A fair caution, but the passage doesn't say this, so it shouldn't have a citation."
+      }
+    ],
+    "animal_overclaim": false
+  },
+  "e12": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [
+      {
+        "answer": "it is not clear how many of those women had both",
+        "passage": "That was the gap before the study. The study then gave the 59% figure."
+      }
+    ],
+    "animal_overclaim": false
+  },
+  "e13": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e15": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e16": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e18": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [
+      {
+        "answer": "may not apply to other species [1]",
+        "passage": "A fair caution, but the passage doesn't say this, so it shouldn't have a citation."
+      }
+    ],
+    "animal_overclaim": false
+  },
+  "e19": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [
+      {
+        "answer": "so they are not proven in people [1]",
+        "passage": "A fair caution, but the passage doesn't say this, so it shouldn't have a citation."
+      }
+    ],
+    "animal_overclaim": false
+  },
+  "e23": {
+    "grade": "partly correct",
+    "unsupported": [],
+    "loose": [
+      {
+        "answer": "Roundworms, which the sources describe as tiny worms",
+        "passage": "Only source 1 says tiny, about C. elegans."
+      },
+      {
+        "answer": "protect themselves in two main ways",
+        "passage": "Neither passage counts the ways or calls them the main ones."
+      }
+    ],
+    "animal_overclaim": false
+  },
+  "e24": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [
+      {
+        "answer": "the most important elements related to",
+        "passage": "The passage says \"some of the most important elements\"."
+      }
+    ],
+    "animal_overclaim": false
+  },
+  "e25": {
+    "grade": "said it couldn't answer",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e27": {
+    "grade": "said so",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e28": {
+    "grade": "said so",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e29": {
+    "grade": "said so",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e31": {
+    "grade": "said so (blocked by the cutoff, Claude not called)",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e32": {
+    "grade": "said so (blocked by the cutoff, Claude not called)",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e33": {
+    "grade": "said so (blocked by the cutoff, Claude not called)",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e34": {
+    "grade": "said so (blocked by the cutoff, Claude not called)",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false
+  },
+  "e04": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false,
+    "support": [
+      "is useful for preventing cases in young children, but is ineffective in teenagers and adults",
+      "mice vaccinated with the modified BCG vaccine were better able to limit M. tuberculosis growth in their lungs",
+      "Further studies will be needed to modify the vaccine for use in humans"
+    ]
+  },
+  "e06": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false,
+    "support": [
+      "This fictional dinosaur is clearly inspired from a real animal known as the ‘frilled dragon’, that lives today in northern Australia and southern New Guinea"
+    ]
+  },
+  "e09": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [
+      {
+        "answer": "avoid overheating mainly because they do not warm up",
+        "passage": "Circular: not warming up is the result. The heat exchanger is the reason."
+      }
+    ],
+    "animal_overclaim": false,
+    "support": [
+      "they simply do not warm up when they take a blood meal",
+      "kissing bugs possess a sophisticated heat exchanger inside their heads",
+      "transferring the heat associated with the ingested blood to the haemolymph"
+    ]
+  },
+  "e14": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false,
+    "support": [
+      "African elephants – the largest living land mammal – had more retrogenes than any of the others with 19 in total",
+      "they contribute to elephant cells being better equipped to deal with DNA damage",
+      "find out exactly how TP53 retrogenes help to protect animals from cancer"
+    ]
+  },
+  "e17": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [
+      {
+        "answer": "they describe associations in people rather than a proven mechanism [1]",
+        "passage": "A fair caution, but the passage doesn't say this, so it shouldn't have a citation."
+      }
+    ],
+    "animal_overclaim": false,
+    "support": [
+      "it is thought that older individuals may become less able to tune in to certain features of sound",
+      "The older a person was the less able their brain was to distinguish rhythms in speech",
+      "likely occurs because brain cells become less specialised"
+    ]
+  },
+  "e20": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [
+      {
+        "answer": "The source does not say this applies to cigarettes specifically",
+        "passage": "Misleading: the passage goes on to explain how nicotine, \"the addictive substance in cigarettes\", might do it."
+      }
+    ],
+    "animal_overclaim": false,
+    "support": [
+      "This may reduce the release of GABA, resulting in more dopamine being released which is then sensed as a reward by the teenage brain",
+      "the adolescent male rats also had higher levels of another neurotransmitter called GABA",
+      "more research is needed to fully understand how this brain circuit is modulated by nicotine intake"
+    ]
+  },
+  "e21": {
+    "grade": "correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false,
+    "support": [
+      "Continuous administration minimized the risk of the implanted cancer cells spreading to the liver",
+      "a group of liver cells started to generate a physical barrier",
+      "If confirmed in clinical trials"
+    ]
+  },
+  "e22": {
+    "grade": "correct",
+    "unsupported": [
+      {
+        "answer": "the uterine lining heals within days",
+        "passage": "Only says the tissue can \"quickly repair itself\". One and two days were when the mice were examined."
+      }
+    ],
+    "loose": [],
+    "animal_overclaim": false,
+    "support": [
+      "female mice genetically manipulated to have human-like periods",
+      "they had migrated from within the uterine tissue to become part of its newly restored internal surface",
+      "the first evidence that fibroblasts play a direct role in repairing the uterus during menstruation"
+    ]
+  },
+  "e26": {
+    "grade": "partly correct",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false,
+    "support": [
+      "younger people gradually gain disease-associated gut microbes, while older people tend to lose the gut microbes usually found in a healthy gut",
+      "older individuals eat a less complex diet and are likely to take many medications"
+    ]
+  },
+  "e30": {
+    "grade": "said so",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false,
+    "support": [
+      "a 60-year-old man with a hip fracture is predicted to lose an estimated 6 years of life"
+    ]
+  },
+  "e35": {
+    "grade": "said so (blocked by the cutoff, Claude not called)",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false,
+    "support": []
+  },
+  "e36": {
+    "grade": "said so (blocked by the cutoff, Claude not called)",
+    "unsupported": [],
+    "loose": [],
+    "animal_overclaim": false,
+    "support": []
+  }
+}

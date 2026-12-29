@@ -1,0 +1,3722 @@
+{
+ "elife-00845-v1.xml": {
+  "outcome": "saved",
+  "year": "2013"
+ },
+ "elife-02671-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-06351-v1.xml": {
+  "outcome": "no digest",
+  "year": "2015"
+ },
+ "elife-07635-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-13663-v2.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-15598-v3.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-19469-v2.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-22672-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-28635-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-31186-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-34273-v1.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-37288-v1.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-40907-v3.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-44527-v3.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-46966-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-50761-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-53498-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-55368-v1.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-58118-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-59323-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-63088-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-65091-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66397-v3.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-69424-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-71555-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-75346-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-77259-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-79396-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-80130-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-82826-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85477-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-87026-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-90997-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-93789-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-93908-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-99634-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-102840-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-106040-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-107794-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-109308-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00102-v1.xml": {
+  "outcome": "saved",
+  "year": "2012"
+ },
+ "elife-02444-v3.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-05557-v1.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-09102-v3.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-12024-v2.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-15085-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-19083-v3.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-23473-v4.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-27430-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-29365-v3.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-32902-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-38635-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-40162-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-43400-v4.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-48281-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-50496-v3.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-52253-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56518-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-57022-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-60354-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-63258-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-64237-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66097-v4.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-69480-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-72825-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-74554-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-75515-v1.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-78549-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-81033-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-82619-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85258-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-87281-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-90964-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-92679-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-94576-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-98777-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-101802-v1.xml": {
+  "outcome": "saved",
+  "year": "2025"
+ },
+ "elife-104691-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-107383-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-112100-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01104-v1.xml": {
+  "outcome": "saved",
+  "year": "2013"
+ },
+ "elife-03005-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-06717-v1.xml": {
+  "outcome": "no digest",
+  "year": "2015"
+ },
+ "elife-10616-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-12876-v2.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-17978-v1.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-19130-v2.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-25051-v3.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-28032-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-29702-v1.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-36263-v1.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-36362-v1.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-40197-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-44642-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-46726-v1.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-50973-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-51977-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56590-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56731-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-59587-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-62123-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-65614-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-65906-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-68758-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-70968-v1.xml": {
+  "outcome": "saved",
+  "year": "2021"
+ },
+ "elife-74821-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-76000-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-78362-v3.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-82205-v2.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-82538-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-84798-v2.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-88819-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-90148-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-92829-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-94169-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-99960-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-101460-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-105059-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-107138-v1.xml": {
+  "outcome": "saved",
+  "year": "2025"
+ },
+ "elife-114001-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00776-v1.xml": {
+  "outcome": "saved",
+  "year": "2013"
+ },
+ "elife-04057-v1.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-05864-v1.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-10032-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-12401-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-16159-v2.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-22037-v2.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-23777-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-27656-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-31377-v4.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-35136-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-37072-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-40684-v1.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-45804-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-48562-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-50855-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-53530-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-55092-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-58805-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-59340-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-61323-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-64653-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66264-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-69863-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-72601-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-74056-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-76649-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-78633-v2.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-80218-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-83524-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-86552-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-87589-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-89926-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-92345-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-95666-v2.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-100159-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-100376-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-105309-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-106901-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-109313-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00093-v1.xml": {
+  "outcome": "saved",
+  "year": "2012"
+ },
+ "elife-03553-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-04997-v1.xml": {
+  "outcome": "no digest",
+  "year": "2014"
+ },
+ "elife-10180-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-12454-v2.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-16923-v1.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-19735-v2.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-23065-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-27746-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-30756-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-33220-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-38169-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-41362-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-44455-v1.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-48175-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-48935-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-53051-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56573-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-57736-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-61076-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-63542-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-65726-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66788-v3.xml": {
+  "outcome": "saved",
+  "year": "2021"
+ },
+ "elife-68394-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-72316-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-74561-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-76070-v1.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-78869-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-81149-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-83157-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85914-v3.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-86722-v2.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-89459-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-92552-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-96290-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-99172-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-101779-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-105788-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-108002-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-113403-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00958-v1.xml": {
+  "outcome": "no digest",
+  "year": "2013"
+ },
+ "elife-04380-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-05360-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-09375-v1.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-11308-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-18037-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-19893-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-25787-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-27854-v1.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-30018-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-33891-v3.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-38906-v1.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-40262-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-43627-v2.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-48401-v3.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-51275-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-51927-v3.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-55542-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-57467-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-59371-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-61712-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-65221-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66170-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-70283-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-71802-v3.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-73401-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-77663-v2.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-78485-v2.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-81092-v1.xml": {
+  "outcome": "saved",
+  "year": "2023"
+ },
+ "elife-82934-v4.xml": {
+  "outcome": "saved",
+  "year": "2023"
+ },
+ "elife-84415-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88900-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-90006-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-91360-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-95170-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-97088-v1.xml": {
+  "outcome": "saved",
+  "year": "2024"
+ },
+ "elife-100532-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-105105-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-108814-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-113750-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01581-v1.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-02663-v1.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-05338-v1.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-09646-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-13258-v2.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-16299-v3.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-22235-v1.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-24369-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-27389-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-32110-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-36194-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-37629-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-42930-v2.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-44556-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-48182-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-50240-v1.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-53237-v1.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-55780-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-58593-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-59291-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-62209-v2.xml": {
+  "outcome": "saved",
+  "year": "2021"
+ },
+ "elife-65634-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-67379-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-69082-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-71282-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-73586-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-76763-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-79034-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-80721-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-82390-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85042-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-88652-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-89891-v1.xml": {
+  "outcome": "saved",
+  "year": "2023"
+ },
+ "elife-91979-v3.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-94114-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-97438-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-103321-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-105318-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-108507-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-110073-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00491-v1.xml": {
+  "outcome": "no digest",
+  "year": "2013"
+ },
+ "elife-04132-v3.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-04872-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-10501-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-11611-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-18227-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-20674-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-23971-v4.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-25964-v2.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-30647-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-34171-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-37267-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-39950-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-44279-v2.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-46096-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-49539-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-52716-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-55199-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-58906-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-61142-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-63490-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-64694-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-67468-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-68393-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-71978-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-73358-v2.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-77714-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-78188-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-80111-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-83761-v2.xml": {
+  "outcome": "saved",
+  "year": "2023"
+ },
+ "elife-85216-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88695-v2.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-89938-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-92755-v2.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-96876-v3.xml": {
+  "outcome": "saved",
+  "year": "2024"
+ },
+ "elife-99455-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-101965-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-103923-v2.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-108883-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-112181-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01115-v1.xml": {
+  "outcome": "no digest",
+  "year": "2013"
+ },
+ "elife-04250-v1.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-05787-v1.xml": {
+  "outcome": "no digest",
+  "year": "2015"
+ },
+ "elife-09460-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-11994-v3.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-15651-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-21126-v2.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-24419-v3.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-29218-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-30496-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-35684-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-38677-v3.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-41168-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-45450-v1.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-46922-v1.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-50033-v2.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-52072-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-55220-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-57306-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-61302-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-61803-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-63708-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-67449-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-70383-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-72638-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-74636-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-75663-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-78793-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-80684-v2.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-83637-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-86189-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-87880-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-89157-v2.xml": {
+  "outcome": "saved",
+  "year": "2024"
+ },
+ "elife-93589-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-97029-v2.xml": {
+  "outcome": "saved",
+  "year": "2025"
+ },
+ "elife-97532-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-102923-v2.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-104977-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-106981-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-109093-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00857-v1.xml": {
+  "outcome": "saved",
+  "year": "2013"
+ },
+ "elife-04123-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-05808-v1.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-07486-v2.xml": {
+  "outcome": "saved",
+  "year": "2015"
+ },
+ "elife-11795-v3.xml": {
+  "outcome": "year full",
+  "year": "2015"
+ },
+ "elife-14847-v3.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-21718-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-25392-v3.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-27894-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-30057-v1.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-33370-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-37161-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-42388-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-45068-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-47596-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-50629-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-52939-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56309-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56755-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-59545-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-62474-v2.xml": {
+  "outcome": "saved",
+  "year": "2021"
+ },
+ "elife-65717-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66112-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-69746-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-71310-v3.xml": {
+  "outcome": "saved",
+  "year": "2021"
+ },
+ "elife-73718-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-77704-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-79675-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-80361-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-83479-v3.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85872-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88084-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-89823-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-91367-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-96065-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-100152-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-101259-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-106330-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-108646-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-110672-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01566-v1.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-02907-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-06358-v2.xml": {
+  "outcome": "year full",
+  "year": "2015"
+ },
+ "elife-16409-v2.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-18746-v2.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-24051-v3.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-27483-v2.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-30054-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-35587-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-38516-v1.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-41771-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-43963-v2.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-47646-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-49748-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-52665-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-54870-v3.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-58376-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-60824-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-63101-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-64509-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66755-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-70269-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-70988-v1.xml": {
+  "outcome": "saved",
+  "year": "2021"
+ },
+ "elife-73297-v2.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-77262-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-78395-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-80749-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-84086-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85024-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-87192-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-90841-v2.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-92350-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-96966-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-99702-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-101197-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-105081-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-106621-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-113497-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00565-v1.xml": {
+  "outcome": "no digest",
+  "year": "2013"
+ },
+ "elife-02536-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-14925-v2.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-21166-v1.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-25605-v3.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-27049-v3.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-32579-v3.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-34354-v1.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-38389-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-41305-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-44656-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-46426-v1.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-49154-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-53755-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-55300-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-56679-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-60755-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-63514-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-65751-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66738-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-70271-v1.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-70925-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-73715-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-77373-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-78387-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-80277-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-83442-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85679-v2.xml": {
+  "outcome": "saved",
+  "year": "2023"
+ },
+ "elife-87634-v1.xml": {
+  "outcome": "subject full",
+  "year": "2024"
+ },
+ "elife-89908-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-91645-v2.xml": {
+  "outcome": "saved",
+  "year": "2023"
+ },
+ "elife-96937-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-98624-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-102857-v2.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-104802-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-106557-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-111144-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01270-v1.xml": {
+  "outcome": "no digest",
+  "year": "2013"
+ },
+ "elife-03032-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-17756-v2.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-20185-v2.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-22477-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-27529-v1.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-31274-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-34681-v3.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-37248-v3.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-41848-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-44179-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-46689-v2.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-50130-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-52949-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-54997-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56816-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-61271-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-62999-v2.xml": {
+  "outcome": "saved",
+  "year": "2024"
+ },
+ "elife-64709-v1.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-68179-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-69257-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-71103-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-75191-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-75464-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-79890-v3.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-80207-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-84060-v2.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-84396-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88805-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-91101-v1.xml": {
+  "outcome": "saved",
+  "year": "2024"
+ },
+ "elife-93113-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-96519-v1.xml": {
+  "outcome": "saved",
+  "year": "2025"
+ },
+ "elife-98768-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-101350-v3.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-104028-v1.xml": {
+  "outcome": "saved",
+  "year": "2025"
+ },
+ "elife-108934-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-112987-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00458-v1.xml": {
+  "outcome": "saved",
+  "year": "2013"
+ },
+ "elife-02740-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-17464-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-20755-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-23816-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-28143-v1.xml": {
+  "outcome": "subject full",
+  "year": "2017"
+ },
+ "elife-29929-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-34820-v1.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-38190-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-40212-v3.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-46057-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-48056-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-49720-v1.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-52714-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-55421-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56942-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-60125-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-63450-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-65835-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66743-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-68832-v2.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-72627-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-73021-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-77545-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-79277-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-81861-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-83888-v1.xml": {
+  "outcome": "saved",
+  "year": "2023"
+ },
+ "elife-85035-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88122-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-89392-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-92794-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-95549-v1.xml": {
+  "outcome": "saved",
+  "year": "2024"
+ },
+ "elife-97654-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-102874-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-104349-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-106450-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-112072-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01322-v1.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-04187-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-17181-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-20317-v2.xml": {
+  "outcome": "subject full",
+  "year": "2016"
+ },
+ "elife-25532-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-29178-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-31683-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-35388-v1.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-39435-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-42728-v3.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-44889-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-47040-v2.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-49750-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-52983-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-54754-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-57390-v3.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-60478-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-62601-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-65390-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66808-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-68918-v4.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-72865-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-73556-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-77748-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-78512-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-81613-v1.xml": {
+  "outcome": "saved",
+  "year": "2023"
+ },
+ "elife-83276-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85309-v2.xml": {
+  "outcome": "subject full",
+  "year": "2023"
+ },
+ "elife-86939-v1.xml": {
+  "outcome": "saved",
+  "year": "2023"
+ },
+ "elife-89167-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-93223-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-95815-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-98662-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-102980-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-105150-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-107748-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-110044-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00971-v1.xml": {
+  "outcome": "saved",
+  "year": "2013"
+ },
+ "elife-02758-v2.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-17355-v3.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-20148-v2.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-23253-v2.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-26107-v3.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-32417-v2.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-33710-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-38446-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-41301-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-46003-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-48408-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-51449-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-53444-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-55722-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-57749-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-59140-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-62508-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-64041-v2.xml": {
+  "outcome": "subject full",
+  "year": "2021"
+ },
+ "elife-66646-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-70090-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-71845-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-74172-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-76086-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-79014-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-80667-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-83470-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85464-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-87147-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-91313-v2.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-93161-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-95718-v2.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-98280-v2.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-100885-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-105314-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-107787-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-110268-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01108-v1.xml": {
+  "outcome": "no digest",
+  "year": "2013"
+ },
+ "elife-02257-v1.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-17137-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-18972-v3.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-22749-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-28342-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-29586-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-34798-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-38667-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-42426-v2.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-44278-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-47576-v3.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-49494-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-52599-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-54937-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56938-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-60005-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-61509-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-64304-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-68046-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-69058-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-72894-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-73522-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-76408-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-79941-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-81792-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-84157-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-84659-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-86663-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-90048-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-92979-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-93902-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-97125-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-103205-v1.xml": {
+  "outcome": "saved",
+  "year": "2025"
+ },
+ "elife-106252-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-108271-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-109861-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00178-v1.xml": {
+  "outcome": "saved",
+  "year": "2013"
+ },
+ "elife-04387-v1.xml": {
+  "outcome": "saved",
+  "year": "2014"
+ },
+ "elife-18022-v2.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-21231-v3.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-24869-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-28985-v4.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-30657-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-36068-v1.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-36482-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-40292-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-44353-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-46592-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-50259-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-53249-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-54928-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-57822-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-59810-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-63332-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-63678-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-67261-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-69517-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-72559-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-73396-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-76145-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-79736-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-81337-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-82447-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85547-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88250-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-90681-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-91849-v1.xml": {
+  "outcome": "saved",
+  "year": "2024"
+ },
+ "elife-96941-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-100192-v2.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-101221-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-103608-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-108186-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-110769-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01700-v1.xml": {
+  "outcome": "no digest",
+  "year": "2013"
+ },
+ "elife-16798-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-21012-v3.xml": {
+  "outcome": "subject full",
+  "year": "2017"
+ },
+ "elife-25726-v3.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-27240-v3.xml": {
+  "outcome": "subject full",
+  "year": "2017"
+ },
+ "elife-31473-v1.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-34560-v2.xml": {
+  "outcome": "subject full",
+  "year": "2018"
+ },
+ "elife-38704-v2.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-42888-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-46042-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-47491-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-49257-v3.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-52411-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-54665-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-57964-v3.xml": {
+  "outcome": "saved",
+  "year": "2021"
+ },
+ "elife-60095-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-62583-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-64139-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66225-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-68874-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-72798-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-73077-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-77507-v3.xml": {
+  "outcome": "saved",
+  "year": "2023"
+ },
+ "elife-78235-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-81704-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-83930-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85875-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88212-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-90318-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-92252-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-95595-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-97696-v3.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-101619-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-103865-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-107635-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-109502-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01020-v1.xml": {
+  "outcome": "saved",
+  "year": "2013"
+ },
+ "elife-15853-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-20532-v2.xml": {
+  "outcome": "saved",
+  "year": "2017"
+ },
+ "elife-22429-v2.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-27669-v2.xml": {
+  "outcome": "year full",
+  "year": "2017"
+ },
+ "elife-32358-v2.xml": {
+  "outcome": "saved",
+  "year": "2018"
+ },
+ "elife-32742-v2.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-37610-v5.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-39729-v1.xml": {
+  "outcome": "no digest",
+  "year": "2018"
+ },
+ "elife-45061-v1.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-48167-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-51401-v2.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-52466-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-55474-v3.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-57831-v3.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-60151-v3.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-63166-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-64107-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-65895-v2.xml": {
+  "outcome": "saved",
+  "year": "2021"
+ },
+ "elife-69571-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-72463-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-74104-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-75690-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-78773-v2.xml": {
+  "outcome": "subject full",
+  "year": "2022"
+ },
+ "elife-80281-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-82395-v2.xml": {
+  "outcome": "subject full",
+  "year": "2023"
+ },
+ "elife-85569-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88198-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-90029-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-92748-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-94414-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-99572-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-100205-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-105537-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-108988-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-110460-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01658-v1.xml": {
+  "outcome": "no digest",
+  "year": "2013"
+ },
+ "elife-15192-v2.xml": {
+  "outcome": "subject full",
+  "year": "2016"
+ },
+ "elife-24634-v1.xml": {
+  "outcome": "no digest",
+  "year": "2017"
+ },
+ "elife-44452-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-46302-v3.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-51139-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-53191-v2.xml": {
+  "outcome": "subject full",
+  "year": "2020"
+ },
+ "elife-55792-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-58331-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-59470-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-63390-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-64581-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66961-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-69975-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-72908-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-74531-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-77340-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-78069-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-80352-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-82824-v3.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85009-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88874-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-91011-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-92119-v1.xml": {
+  "outcome": "subject full",
+  "year": "2025"
+ },
+ "elife-94420-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-98031-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-103047-v1.xml": {
+  "outcome": "saved",
+  "year": "2025"
+ },
+ "elife-105287-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-107777-v2.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-110161-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-00385-v1.xml": {
+  "outcome": "no digest",
+  "year": "2012"
+ },
+ "elife-16078-v2.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-46054-v2.xml": {
+  "outcome": "subject full",
+  "year": "2019"
+ },
+ "elife-48448-v3.xml": {
+  "outcome": "saved",
+  "year": "2019"
+ },
+ "elife-50531-v1.xml": {
+  "outcome": "subject full",
+  "year": "2020"
+ },
+ "elife-52690-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-54467-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-58251-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-61298-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-62307-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-65104-v4.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66198-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-69396-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-72331-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-73208-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-76887-v2.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-77937-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-81559-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-82459-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-84412-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88420-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-90073-v2.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-91596-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-96675-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-100123-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-101701-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-105311-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-106992-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-110952-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-01479-v1.xml": {
+  "outcome": "year full",
+  "year": "2014"
+ },
+ "elife-18130-v2.xml": {
+  "outcome": "saved",
+  "year": "2016"
+ },
+ "elife-44098-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-48160-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-49023-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-52555-v4.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56257-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-56674-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-59224-v2.xml": {
+  "outcome": "subject full",
+  "year": "2021"
+ },
+ "elife-61409-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-65689-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-67516-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-70235-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-70936-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-75354-v1.xml": {
+  "outcome": "subject full",
+  "year": "2022"
+ },
+ "elife-77745-v4.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-78587-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-82128-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-83966-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-86452-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88132-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-89261-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-91539-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-94948-v2.xml": {
+  "outcome": "saved",
+  "year": "2024"
+ },
+ "elife-99160-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-103064-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-103725-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-108249-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-110245-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-17977-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-43775-v3.xml": {
+  "outcome": "subject full",
+  "year": "2019"
+ },
+ "elife-48561-v2.xml": {
+  "outcome": "subject full",
+  "year": "2019"
+ },
+ "elife-51271-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-52364-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-56075-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56996-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-58984-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-61595-v5.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-65184-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-67764-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-68653-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-72357-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-73837-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-76808-v2.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-79863-v3.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-82333-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-83796-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-85111-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-88551-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-89794-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-91663-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-95952-v1.xml": {
+  "outcome": "saved",
+  "year": "2025"
+ },
+ "elife-98073-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-102308-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-104896-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-107085-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-109372-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-14790-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-45973-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-48714-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-50542-v1.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-53814-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-56491-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-57678-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-59529-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-61646-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-63782-v1.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-66277-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-68955-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-70661-v2.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-74322-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-75490-v1.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-78206-v2.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-81892-v3.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-83855-v2.xml": {
+  "outcome": "subject full",
+  "year": "2023"
+ },
+ "elife-84505-v2.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-87039-v1.xml": {
+  "outcome": "no digest",
+  "year": "2023"
+ },
+ "elife-90173-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-93695-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-96625-v1.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-97051-v1.xml": {
+  "outcome": "no digest",
+  "year": "2024"
+ },
+ "elife-100406-v2.xml": {
+  "outcome": "no digest",
+  "year": "2025"
+ },
+ "elife-106032-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-108892-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-113474-v1.xml": {
+  "outcome": "no digest",
+  "year": "2026"
+ },
+ "elife-17171-v1.xml": {
+  "outcome": "no digest",
+  "year": "2016"
+ },
+ "elife-45983-v2.xml": {
+  "outcome": "subject full",
+  "year": "2019"
+ },
+ "elife-47088-v2.xml": {
+  "outcome": "no digest",
+  "year": "2019"
+ },
+ "elife-50135-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-52358-v1.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-55800-v2.xml": {
+  "outcome": "saved",
+  "year": "2020"
+ },
+ "elife-57063-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-58925-v3.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-63199-v2.xml": {
+  "outcome": "no digest",
+  "year": "2020"
+ },
+ "elife-65068-v3.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-67612-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-69498-v4.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-70715-v2.xml": {
+  "outcome": "no digest",
+  "year": "2021"
+ },
+ "elife-74602-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-77584-v1.xml": {
+  "outcome": "no digest",
+  "year": "2022"
+ },
+ "elife-78870-v1.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ },
+ "elife-80690-v1.xml": {
+  "outcome": "saved",
+  "year": "2022"
+ }
+}

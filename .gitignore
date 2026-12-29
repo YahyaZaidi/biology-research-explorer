@@ -1,0 +1,15 @@
+# Private
+.env
+.streamlit/secrets.toml
+
+# Made on each computer
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/ask_usage.db*
+
+# Chroma makes this folder again when it opens. Never commit it: its files can contain
+# leftover computer memory, which might include the API key.
+data/elife/chroma/*/
+*.tmp

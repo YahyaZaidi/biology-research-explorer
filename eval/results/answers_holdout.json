@@ -1,0 +1,609 @@
+{
+  "settings": {
+    "date": "2026-12-29",
+    "part": "holdout",
+    "model": "claude-haiku-5-5",
+    "cutoff": 0.25,
+    "chunks kept": 5,
+    "max chunks per article": null,
+    "price per million tokens": {
+      "input": 0.1,
+      "output": 0.5
+    }
+  },
+  "results": [
+    {
+      "id": "e04",
+      "type": "one_article",
+      "split": "holdout",
+      "style": "normal",
+      "everyday_words": true,
+      "question": "Does the TB jab work for adults?",
+      "answers": [
+        {
+          "url": "https://elifesciences.org/articles/89157",
+          "quote": "is useful for preventing cases in young children, but is ineffective in teenagers and adults",
+          "tested_in": "people"
+        }
+      ],
+      "animal_risk": false,
+      "answer": "No, according to the sources. The current TB vaccine, BCG, is useful for preventing cases in young children but is ineffective in teenagers and adults [1].\n\nA modified BCG vaccine has shown promise in early research. Immune cells trained with it controlled *M. tuberculosis* growth better than macrophages trained with the original vaccine, and mice vaccinated with it limited bacterial growth in their lungs better than mice given the original [1]. These are results from mice and immune cells, and the authors say further studies will be needed before the vaccine can be modified for use in humans [1].",
+      "best_score": 0.4680345058441162,
+      "sources": [
+        {
+          "number": 1,
+          "title": "A modified BCG with depletion of enzymes associated with peptidoglycan amidation induces enhanced protection against tuberculosis in mice",
+          "url": "https://elifesciences.org/articles/89157",
+          "published_at": "2024-04-19",
+          "passages": [
+            "Tuberculosis is the leading cause of death from an infectious disease worldwide, partially due to a lack of access to drug treatments in certain countries where the disease is common. The only available tuberculosis vaccine – known as the BCG vaccine – is useful for preventing cases in young children, but is ineffective in teenagers and adults. So, there is a need to develop new vaccines that offer better, and longer lasting, durable protection in people of all ages. During an infection, our immune system recognizes markers known as PAMPs on the surface of bacteria, viruses or other disease-causing pathogens. The recognition of PAMPs by the immune system enables the body to distinguish foreign invading organisms from its own cells and tissues, thus triggering a response that fights the infection. If the body encounters the infectious agent again in the future, the immune system is able to quickly recognize and eliminate it before it can cause disease. Vaccines protect us by mimicking the appearance of the pathogen to trigger the first immune response without causing the illness. The BCG vaccine contains live bacteria that are closely related to the bacterium responsible for tuberculosis called Mycobacterium tuberculosis. Both M. tuberculosis and the live bacteria used in the BCG vaccine are able to hide an important PAMP, known as the NOD-1 ligand, from the immune system, making it harder for the body to detect them. The NOD-1 ligand forms part of the bacterial cell wall and modifying the BCG bacterium so it cannot disguise this PAMP may lead to a new, more effective vaccine. To investigate this possibility, Shaku et al. used a gene editing approach to develop a modified version of the BCG bacterium which is unable to hide its NOD-1 ligand when treated with a specific drug. Immune cells trained with the modified BCG vaccine were more effective at controlling the growth of M. tuberculosis than macrophages trained using the original vaccine. Furthermore, mice vaccinated with the modified BCG vaccine were better able to limit M. tuberculosis growth in their lungs than mice that had received the original vaccine. These findings offer a new candidate vaccine in the fight against tuberculosis. Further studies will be needed to modify the vaccine for use in humans. More broadly, this work demonstrates that gene editing can be used to expose a specific PAMP present in a live vaccine. This may help develop more effective vaccines for other diseases in the future."
+          ],
+          "cited": true
+        },
+        {
+          "number": 2,
+          "title": "Identification of nonsense-mediated decay inhibitors that alter the tumor immune landscape",
+          "url": "https://elifesciences.org/articles/95952",
+          "published_at": "2025-02-17",
+          "passages": [
+            "The findings suggest that the drug developed by Cook et al. may make it easier for the immune system to identify and destroy certain cancer cells. This might also be relevant for other conditions involving nonsense-mediated decay, such as cystic fibrosis, Alport’s disease, and Duchenne muscular dystrophy. If further studies confirm that the drug is safe and effective in humans, it could be used alongside cancer immunotherapies to improve patient response rates."
+          ],
+          "cited": false
+        }
+      ],
+      "warnings": [],
+      "tokens": {
+        "input": 1524,
+        "output": 312
+      },
+      "claude_seconds": 2.1499091668520123,
+      "total_seconds": 2.235051542054862,
+      "citations": [
+        1
+      ],
+      "cost": 0.00030839999999999996
+    },
+    {
+      "id": "e06",
+      "type": "one_article",
+      "split": "holdout",
+      "style": "normal",
+      "everyday_words": false,
+      "question": "Which real animal was the dinosaur with the neck frill in Jurassic Park based on?",
+      "answers": [
+        {
+          "url": "https://elifesciences.org/articles/44455",
+          "quote": "This fictional dinosaur is clearly inspired from a real animal known as the ‘frilled dragon’",
+          "tested_in": "lizards"
+        }
+      ],
+      "animal_risk": false,
+      "answer": "The dinosaur with the neck frill in Jurassic Park is clearly inspired by a real animal known as the 'frilled dragon' [1]. That animal is also called Chlamydosaurus kingii, and it lives today in northern Australia and southern New Guinea [1].",
+      "best_score": 0.650583028793335,
+      "sources": [
+        {
+          "number": 1,
+          "title": "Elastic instability during branchial ectoderm development causes folding of the Chlamydosaurus erectile frill",
+          "url": "https://elifesciences.org/articles/44455",
+          "published_at": "2019-06-25",
+          "passages": [
+            "In Jurassic Park, while the computer programmer Dennis Nedry attempts to smuggle dinosaur embryos off the island, he gets attacked and killed by a mid-sized dinosaur that erects a frightening neck frill. This fictional dinosaur is clearly inspired from a real animal known as the ‘frilled dragon’, that lives today in northern Australia and southern New Guinea. These lizards, also known as Chlamydosaurus kingii, have a large disc of skin that sits around their head and neck. This frill is usually folded back against the body, but can spread in a spectacular fashion to scare off predators and competitors. Folding of the left and right side of the frill occurs at three pre-formed ridges. But, it remains unclear which ancestral structure evolved to become the dragon’s frill, and how the ridges in the frill form during development. Now, Montandon, Fofonjka, and Milinkovitch show that the dragon’s frill, as well as the bone and cartilage that support it, develop from a part of the embryo known as the branchial arches.",
+            "As the frill develops, the front side of the skin forms three successive folds, which make up the pre-formed ridges. Studying the formation of these ridges revealed that they do not emerge from increased growth at the folding sites, but from physical forces – whereby the growth of the frill is constrained by its attachment to the neck. This causes the top layer to buckle, creating the folds of the frill. Montandon, Fofonjka, and Milinkovitch then simulated this mechanism of growth in a computer model and found it could recapitulate how folds develop in the frill of real lizard embryos. These results provide further evidence that physical processes, as well as genetic programs, can shape tissues and organs during an embryo’s development. Furthermore, changes in how the branchial arches develop between lizard species highlights how evolution is able to ‘recycle’ old structures into new shapes with different roles."
+          ],
+          "cited": true
+        },
+        {
+          "number": 2,
+          "title": "Microstructural and crystallographic evolution of palaeognath (Aves) eggshells",
+          "url": "https://elifesciences.org/articles/81092",
+          "published_at": "2023-01-31",
+          "passages": [
+            "About 50 species of birds on the planet today do not belong to the same group as the other 10,000 currently in existence. Known as the paleognaths, this small clade features many of the largest and heaviest avian specimens on Earth, bringing together ostriches and their distant South American relatives the rheas, as well as emus and cassowaries. Kiwis and ground-dwelling species known as tinamous complete the family. None of these birds can fly, except for the tinamous. Paleognath eggs are also somewhat distinct from the rest of the avian population, being larger and sporting thicker shells. Advanced genetic analyses in the late 2000’s have upended researchers’ understanding of in what sequence these birds have evolved, and how they are related to each other. The new phylogenetic family tree offers the opportunity to re-evaluate previous conclusions about this group, which could in turn clarify the evolution and lifestyle of flightless modern and extinct dinosaurs. Choi et al. decided to use this updated genetic information to better understand how paleognath eggs have evolved. Traditionally, these have been loosely classified into three types (rhea-style, ostrich-style and tinamou-style) based on various morphological features. Their microstructure, however, remains poorly studied, and it is unclear whether this categorisation reflects evolutionary processes. Aiming to fill this gap, Choi et al. employed electron microscopy approaches to examine the microstructure of the eggshell in all groups of paleognath birds (including the now extinct moas from New Zealand and elephant birds from Madagascar), as well as in selected species of flying birds and non-avian dinosaurs. Combined with the new evolutionary tree and additional analyses, these experiments suggest that the ancestor of the paleognaths laid rhea-style eggs, which are still the most common type amongst the family. In fact, several non-paleognath bird eggs also showed these features. In contrast, ostrich-style and tinamou-style eggs seem to have evolved independently in several distantly related species within the group. Equipped with this knowledge, it may become possible for ornithologists to decipher how eggshells evolved in other lineages of flightless birds, and for palaeontologists to better interpret fossil bird and other dinosaur eggs."
+          ],
+          "cited": false
+        }
+      ],
+      "warnings": [],
+      "tokens": {
+        "input": 1952,
+        "output": 91
+      },
+      "claude_seconds": 0.9422249579802155,
+      "total_seconds": 0.9531299169175327,
+      "citations": [
+        1
+      ],
+      "cost": 0.00024070000000000002
+    },
+    {
+      "id": "e09",
+      "type": "one_article",
+      "split": "holdout",
+      "style": "normal",
+      "everyday_words": true,
+      "question": "How do insects that drink warm blood avoid overheating?",
+      "answers": [
+        {
+          "url": "https://elifesciences.org/articles/26107",
+          "quote": "kissing bugs possess a sophisticated heat exchanger inside their heads",
+          "tested_in": "kissing bugs"
+        }
+      ],
+      "animal_risk": false,
+      "answer": "Kissing bugs avoid overheating mainly because they do not warm up when they take a blood meal [1]. Blood can be 20° to 25°C warmer than the insect, and a kissing bug may ingest up to 10 times its own weight in about fifteen minutes [1]. Researchers found that kissing bugs have a heat exchanger inside their heads. It transfers heat from the ingested blood to the haemolymph (insect blood), and the two fluids flow in opposite directions through ducts that lie close together [1]. The source describes this as a system that cools the ingested blood [1]. The sources only cover kissing bugs, so they do not show how other blood-feeding insects manage heat [1].",
+      "best_score": 0.7059834599494934,
+      "sources": [
+        {
+          "number": 1,
+          "title": "Countercurrent heat exchange and thermoregulation during blood-feeding in kissing bugs",
+          "url": "https://elifesciences.org/articles/26107",
+          "published_at": "2017-11-21",
+          "passages": [
+            "Many insect species have adopted the blood of birds and mammals as their main or even only food. Yet, blood is not freely available in nature, but it circulates inside vessels hidden under the skin of animals much bigger than the insect and capable of defending themselves from getting bitten. To succeed in getting a meal, blood-sucking insects must be able to feed quickly and take in as much blood as possible. Each time that they do this, a huge amount of warm fluid enters their body in just a few minutes. The blood temperature can be up to 20° or 25°C warmer than the insect itself. Moreover, an insect called a kissing bug may ingest up to 10 times its own weight in only fifteen minutes. The consequence is overheating and potentially harmful thermal stress. Kissing bugs do not seem to suffer any harmful consequence of taking massive meals from warm-blooded animals. But why? The answer was unexpected: they simply do not warm up when they take a blood meal. However, it was not known how they manage to cool down the ingested blood. By combining classical methods of studying anatomy with state of the art technologies, Lahondère et al. discovered that kissing bugs possess a sophisticated heat exchanger inside their heads. It works by transferring the heat associated with the ingested blood to the haemolymph (insect blood); these fluids circulate in opposite directions inside ducts that are close to each other in the head. The discovery of a new system used by insects to cope with thermal stress expands our knowledge of insect physiology and opens new lines of research. The kissing bug heat exchanger could also serve as inspiration for equivalent technological systems. Last but not least, kissing bugs spread the parasites that cause Chagas disease in the Americas. Finding ways to disrupt the heat exchanger could prevent kissing bugs from feeding on blood, and so help to control the spread of disease."
+          ],
+          "cited": true
+        },
+        {
+          "number": 2,
+          "title": "Antagonistic effects of intraspecific cooperation and interspecific competition on thermal performance",
+          "url": "https://elifesciences.org/articles/57022",
+          "published_at": "2020-08-18",
+          "passages": [
+            "Insects, reptiles and many other animals are often referred to as being ‘cold-blooded’ because, unlike mammals and birds, their body temperature fluctuates with the temperature of their surrounding environment. As a result, many cold-blooded animals are very sensitive to changes in local climate. Environmental factors, such as temperature and precipitation, as well biotic factors, such as two species competing for food or the presence of a predator, may influence how well an animal performs at different temperatures. However, few studies have examined how both environmental and biotic factors affect the range of temperatures in which a cold-blooded animal is able to survive and reproduce. When Asian burying beetles reproduce, they lay their eggs around buried animal carcasses that can provide food for their offspring. Previous studies have found that individual burying beetles can cooperate with each other to defend themselves against their main competitor, blowflies, which also lay their eggs on animal carcasses.",
+            "Larger groups of burying beetles were able to survive and reproduce in a greater range of temperatures than smaller groups, even when blowflies were present. This suggests that increasing the amount bury beetles cooperate with each other may make them more resilient to changes in temperature. The Earth is currently experiencing a period of climate change and therefore it is important to understand how different species of animals may respond to to changing temperatures. These findings reinforce the idea that even a small change in temperature may lead to changes in how different species interact with each other, which in turn influences the ecosystem in which they live."
+          ],
+          "cited": false
+        }
+      ],
+      "warnings": [],
+      "tokens": {
+        "input": 1669,
+        "output": 454
+      },
+      "claude_seconds": 2.459544333163649,
+      "total_seconds": 2.4743750831112266,
+      "citations": [
+        1
+      ],
+      "cost": 0.0003939
+    },
+    {
+      "id": "e14",
+      "type": "one_article",
+      "split": "holdout",
+      "style": "normal",
+      "everyday_words": false,
+      "question": "What might protect elephants from getting cancer?",
+      "answers": [
+        {
+          "url": "https://elifesciences.org/articles/11994",
+          "quote": "several of the TP53 retrogenes in African elephants are likely to be able to produce the tumor suppressor protein and that they contribute to elephant cells being better equipped to deal with DNA damage",
+          "tested_in": "elephant DNA and cells"
+        }
+      ],
+      "animal_risk": false,
+      "answer": "The sources suggest that extra copies of the TP53 gene may help protect elephants from cancer, though the link is not yet fully established. TP53 normally makes a tumor suppressor protein that slows cell growth while DNA damage is repaired, or triggers cell death if the stress is too great [1]. Sulak et al. studied 61 animals and found that African elephants had more TP53 retrogenes than any other species studied, with 19 in total [1]. As species evolved larger body sizes, they also evolved more of these retrogenes [1].\n\nThe study's further experiments indicate that several of the African elephant retrogenes are likely able to produce the tumor suppressor protein, and that they help elephant cells deal better with DNA damage [1]. These experiments were on elephant cells, not on cancer in living elephants. The authors note that the next step is to find out exactly how the retrogenes protect animals from cancer [1].\n\nThe other two sources, on fruit fly tumors and RNA interference, do not address elephants [2][3].",
+      "best_score": 0.6374722719192505,
+      "sources": [
+        {
+          "number": 1,
+          "title": "TP53 copy number expansion is associated with the evolution of increased body size and an enhanced DNA damage response in elephants",
+          "url": "https://elifesciences.org/articles/11994",
+          "published_at": "2016-09-19",
+          "passages": [
+            "As time passes, healthy cells are more likely to become cancerous because more and more damaging mutations accumulate in the cell’s DNA. Assuming that all cells have a similar risk of acquiring mutations, larger and longer-lived animals – like elephants – should have a higher risk of cancer than smaller, shorter-lived animals – like mice. However, there does not appear to be any link between the size of an animal and its risk of developing cancer. Consequently, a key question in cancer biology is how very large animals protect themselves against these diseases. One gene that is often damaged during an animal’s lifetime is called TP53. This gene normally produces a tumor suppressor protein that senses when DNA is damaged or a cell is under stress and either briefly slows the cell’s growth while the damage is repaired or triggers cell death if the stress is overwhelming. One way that large animals could reduce their risk of cancer is to have extra copies of TP53 or other genes that encode tumor suppressor proteins. Here Sulak et al. used an evolutionary genomics approach to study TP53 in 61 animals of various sizes, including several large animals such as African elephants and Minke whales. All of the animals studied had at least one copy of TP53, and several had a few extra copies, known as TP53 retrogenes. African elephants – the largest living land mammal – had more retrogenes than any of the others with 19 in total. To investigate why African elephants have so many TP53 retrogenes, Sulak et al. also analyzed DNA from Asian elephants and several other closely related, but now extinct species, including the woolly mammoth. As expected, as species evolved larger body sizes they also evolved more TP53 retrogenes. Further experiments indicate that several of the TP53 retrogenes in African elephants are likely to be able to produce the tumor suppressor protein and that they contribute to elephant cells being better equipped to deal with DNA damage. The next step following on from this work will be to find out exactly how TP53 retrogenes help to protect animals from cancer."
+          ],
+          "cited": true
+        },
+        {
+          "number": 2,
+          "title": "The antimicrobial peptide defensin cooperates with tumour necrosis factor to drive tumour cell death in Drosophila",
+          "url": "https://elifesciences.org/articles/45061",
+          "published_at": "2019-07-30",
+          "passages": [
+            "Animals have a natural defence system – the immune system – that is needed to fight off disease-causing microbes, known as pathogens. One way the immune system attacks pathogens is by producing small microbe-killing molecules called antimicrobial peptides. These antimicrobial peptides carry a positive charge, which allows them to interact with and disrupt the negatively charged cell surfaces of many microbes. Healthy animal cells do not have these negatively charged components on their cell surface, which means they are invisible to antimicrobial peptides. Studies have reported that antimicrobial peptides can attack cancer cells grown in a dish. However, it was unclear whether they could fight cancer cells in a live animal. Parvy et al. have now addressed this issue by studying tumours in the larvae of fruit flies. Flies with tumours made an antimicrobial peptide called Defensin, which normally helps to fight infections. When Parvy et al. deleted the gene coding for Defensin, less tumour cells were dying and the tumours became bigger."
+          ],
+          "cited": true
+        },
+        {
+          "number": 3,
+          "title": "Many si/shRNAs can kill cancer cells by targeting multiple survival genes through an off-target mechanism",
+          "url": "https://elifesciences.org/articles/29702",
+          "published_at": "2017-10-24",
+          "passages": [
+            "This revealed that several messenger RNAs, other than those for CD95 and CD95L, were unintentionally being targeted, including many that code for proteins that cells need to survive. Further examination of the messenger RNA for CD95 and CD95L showed that they contain short sequences that are similar to those in the messenger RNAs of the genes that encode these survival proteins. Putzbach et al. were able to study and then predict which siRNA sequences would be toxic to cancer cells. These findings indicate that an RNAi off-target effect may actually be used to kill cancer cells. Future studies will determine whether this effect could be exploited to shrink tumors in animal models of cancer. If successful, this in turn could lead to new treatments for cancer patients."
+          ],
+          "cited": true
+        }
+      ],
+      "warnings": [],
+      "tokens": {
+        "input": 1905,
+        "output": 584
+      },
+      "claude_seconds": 3.138196791987866,
+      "total_seconds": 3.154969458002597,
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "cost": 0.0004825
+    },
+    {
+      "id": "e17",
+      "type": "one_article",
+      "split": "holdout",
+      "style": "casual",
+      "everyday_words": true,
+      "question": "why do old people struggle to follow a chat in a noisy room",
+      "answers": [
+        {
+          "url": "https://elifesciences.org/articles/55300",
+          "quote": "The older a person was the less able their brain was to distinguish rhythms in speech",
+          "tested_in": "people"
+        }
+      ],
+      "animal_risk": false,
+      "answer": "Older people may find it harder to follow speech in noise because they become less able to tune in to certain features of sound. This is thought to be the reason, but the exact cause is not yet clear [1]. In a study of 64 people aged 18 to 78 who listened to speech in a noisy setting during fMRI, the brain's tuning to the timing or rhythm of speech was broader in older individuals. Younger participants were better able to finely tune into this feature, and the older a person was, the less able their brain was to distinguish speech rhythms, which would likely make it harder to understand what was said [1]. The authors suggest this hearing change likely occurs because brain cells become less specialised over time [1]. These findings come from brain imaging of human listeners, so they describe associations in people rather than a proven mechanism [1].",
+      "best_score": 0.5339530110359192,
+      "sources": [
+        {
+          "number": 1,
+          "title": "Temporal selectivity declines in the aging human auditory cortex",
+          "url": "https://elifesciences.org/articles/55300",
+          "published_at": "2020-07-03",
+          "passages": [
+            "It can often be difficult for an older person to understand what someone is saying, particularly in noisy environments. Exactly how and why this age-related change occurs is not clear, but it is thought that older individuals may become less able to tune in to certain features of sound. Newer tools are making it easier to study age-related changes in hearing in the brain. For example, functional magnetic resonance imaging (fMRI) can allow scientists to ‘see’ and measure how certain parts of the brain react to different features of sound. Using fMRI data, researchers can compare how younger and older people process speech. They can also track how speech processing in the brain changes with age. Now, Erb et al. show that older individuals have a harder time tuning into the rhythm of speech. In the experiments, 64 people between the ages of 18 to 78 were asked to listen to speech in a noisy setting while they underwent fMRI. The researchers then tested a computer model using the data. In the older individuals, the brain’s tuning to the timing or rhythm of speech was broader, while the younger participants were more able to finely tune into this feature of sound. The older a person was the less able their brain was to distinguish rhythms in speech, likely making it harder to understand what had been said. This hearing change likely occurs because brain cells become less specialised overtime, which can contribute to many kinds of age-related cognitive decline. This new information about why understanding speech becomes more difficult with age may help scientists develop better hearing aids that are individualised to a person’s specific needs."
+          ],
+          "cited": true
+        },
+        {
+          "number": 2,
+          "title": "Natural ITD statistics predict human auditory spatial perception",
+          "url": "https://elifesciences.org/articles/51927",
+          "published_at": "2020-10-12",
+          "passages": [
+            "When a person hears a sound, how do they work out where it is coming from? A sound coming from your right will reach your right ear a few fractions of a millisecond earlier than your left. The brain uses this difference, known as the interaural time difference or ITD, to locate the sound. But humans are also much better at localizing sounds that come from sources in front of them than from sources by their sides. This may be due in part to differences in the number of neurons available to detect sounds from these different locations. It may also reflect differences in the rates at which those neurons fire in response to sounds. But these factors alone cannot explain why humans are so much better at localizing sounds in front of them. Pavão et al. showed that the brain has evolved the ability to detect natural patterns that exist in sounds as a result of their location, and to use those patterns to optimize the spatial perception of sounds. Pavão et al. showed that the way in which the head and inner ear filter incoming sounds has two consequences for how we perceive them. Firstly, the change in ITD for sounds coming from different sources in front of a person is greater than for sounds coming from their sides. And secondly, the ITD for sounds that originate in front of a person varies more over time than the ITD for sounds coming from the periphery. By playing sounds to healthy volunteers while removing these differences, Pavão et al. found that natural ITD statistics were correlated with a person’s ability to tell where a sound was coming from."
+          ],
+          "cited": false
+        }
+      ],
+      "warnings": [],
+      "tokens": {
+        "input": 1478,
+        "output": 438
+      },
+      "claude_seconds": 2.3829902911093086,
+      "total_seconds": 2.3955310001038015,
+      "citations": [
+        1
+      ],
+      "cost": 0.0003668
+    },
+    {
+      "id": "e20",
+      "type": "one_article",
+      "split": "holdout",
+      "style": "normal",
+      "everyday_words": true,
+      "question": "Why might teenagers get hooked on cigarettes more easily than adults?",
+      "answers": [
+        {
+          "url": "https://elifesciences.org/articles/62999",
+          "quote": "This may reduce the release of GABA, resulting in more dopamine being released which is then sensed as a reward by the teenage brain",
+          "tested_in": "male rats"
+        }
+      ],
+      "animal_risk": true,
+      "careless_answer": "Stating the brain explanation as fact for teenagers. It is a suggestion based on young male rats.",
+      "answer": "Teenagers may be more vulnerable to addiction because their brains are still reorganizing. Researchers think these changes, especially in the dopamine system that produces feelings of reward, may explain why teens are more prone to drug addiction [1]. The source does not say this applies to cigarettes specifically.\n\nOne proposed mechanism involves nicotine, the addictive substance in cigarettes. Nicotine can bind to nicotinic acetylcholine receptors and make them less sensitive to acetylcholine. This may reduce GABA release, which could leave more dopamine free to be sensed as reward by the teenage brain [1]. However, this is a possibility the authors raise, and the source says more research is needed to understand how nicotine affects this circuit [1].\n\nThe underlying findings come from studies in male rats, not people. In those rats, adolescents had higher GABA levels and a dopamine response to receptor blockade that differed from adults [1].",
+      "best_score": 0.6222963929176331,
+      "sources": [
+        {
+          "number": 1,
+          "title": "A unique multi-synaptic mechanism involving acetylcholine and GABA regulates dopamine release in the nucleus accumbens through early adolescence in male rats",
+          "url": "https://elifesciences.org/articles/62999",
+          "published_at": "2024-06-11",
+          "passages": [
+            "During adolescence, chemicals and cells in the brain undergo significant reorganization. These changes are thought to be why teenagers are often more vulnerable to developing drug addictions and psychiatric disorders. However, it is not fully understood how the brain transforms during this transitional period. Most of this reorganization takes place in the dopamine system which is responsible for triggering pleasurable sensations, including the feeling of reward after taking drugs. In 2020, a group of researchers found that adolescent male rats released less of the chemical dopamine in a part of the brain involved in the reward pathway than adult rats. But it was unclear what was causing this age-related effect. To investigate, Iacino et al. – including some of the researchers involved in the 2020 study –blocked a family of receptors called nAChRs (short for nicotinic acetylcholine receptors) in the brain cells of male rats. These receptors bind to a neurotransmitter called acetylcholine which stimulates cells to release dopamine. Iacino et al. found that inhibiting a specific type of nAChR led to a decrease in dopamine in adult rats, but an increase in early adolescent rats. However, this effect was not observed when other types of nAChRs were inhibited. Iacino et al. found that the adolescent male rats also had higher levels of another neurotransmitter called GABA which blocks the release of dopamine. This led them to hypothesize that the reduced levels of dopamine in early adolescence may be due to increased levels of GABA, which is secreted by specialized cells which also have nAChRs on their surface. To investigate, Iacino et al. blocked two receptors for GABA that are found on dopamine-releasing neurons before exposing the rats to the nAChR inhibitor. This caused the adolescent rats to release less dopamine following nAChR inhibition, similar to the levels observed in adult rats. These findings suggest that the nAChR inhibitor leads to a rise in dopamine by stopping cells from releasing GABA – but only in adolescent rats. The work of Iacino et al. demonstrates how the dopamine system differs in adolescence, which may provide new insights in to why teenagers are often more susceptible to addiction. For instance, nicotine, the addictive substance in cigarettes, can also bind to nAChRs and make them less sensitive to acetylcholine. This may reduce the release of GABA, resulting in more dopamine being released which is then sensed as a reward by the teenage brain. However, more research is needed to fully understand how this brain circuit is modulated by nicotine intake."
+          ],
+          "cited": true
+        },
+        {
+          "number": 2,
+          "title": "Differential methylation between ethnic sub-groups reflects the effect of genetic ancestry and environmental exposures",
+          "url": "https://elifesciences.org/articles/20532",
+          "published_at": "2017-01-03",
+          "passages": [
+            "In addition, the methylation patterns at DNA locations known to be affected by environmental exposures – for example, by exposure to tobacco while in the womb – were disproportionately likely to be methylated differently in different sub-groups. Now that more is known about the relative effects of race/ethnicity and genetic ancestry on methylation, the next step is to apply this knowledge to disease processes. This will help us to better understand the source of health disparities across different groups of people."
+          ],
+          "cited": false
+        }
+      ],
+      "warnings": [],
+      "tokens": {
+        "input": 1580,
+        "output": 563
+      },
+      "claude_seconds": 3.1267678330186754,
+      "total_seconds": 3.1436737088952214,
+      "citations": [
+        1
+      ],
+      "cost": 0.0004395
+    },
+    {
+      "id": "e21",
+      "type": "one_article",
+      "split": "holdout",
+      "style": "normal",
+      "everyday_words": true,
+      "question": "Is there a way to stop bowel cancer spreading to the liver?",
+      "answers": [
+        {
+          "url": "https://elifesciences.org/articles/80690",
+          "quote": "Continuous administration minimized the risk of the implanted cancer cells spreading to the liver while also creating fewer side effects",
+          "tested_in": "mice"
+        }
+      ],
+      "animal_risk": true,
+      "careless_answer": "Presenting steady low doses as a proven treatment. They worked in mice and still need clinical trials.",
+      "answer": "A possible approach is continuous, low-dose delivery of interferon alpha. In a study of mice with colorectal cancer cells implanted into the wall of the large intestine, continuous administration minimized the risk of the cancer cells spreading to the liver [1]. The researchers found that, upon receiving continuous doses, a group of liver cells began generating a physical barrier that stopped cancer cells from invading the organ [1].\n\nThis evidence is limited. The work was done in mice, and the authors say the results would need confirmation in clinical trials before suggesting that colorectal patients having tumor removal surgery might benefit from continuous interferon alpha [1]. Earlier trials of interferon alpha given in high, pulsed doses had only limited success and caused severe side effects [1].",
+      "best_score": 0.5722081065177917,
+      "sources": [
+        {
+          "number": 1,
+          "title": "Continuous sensing of IFNα by hepatic endothelial cells shapes a vascular antimetastatic barrier",
+          "url": "https://elifesciences.org/articles/80690",
+          "published_at": "2022-10-25",
+          "passages": [
+            "Colorectal cancer remains one of the most widespread and deadly cancers worldwide. Poor health outcomes are usually linked to diseased cells spreading from the intestine to create new tumors in the liver or other parts of the body. Treatment involves surgically removing the initial tumors in the bowel, but patient survival could be improved if, in parallel, their immune system was ‘boosted’ to destroy cancer cells before they can form other tumors. Interferon alpha is a small protein which helps to coordinate how the immune system recognizes and deactivates foreign agents and cancerous cells. It has recently been trialed as a colorectal cancer treatment to prevent tumors from spreading to the liver, but only with limited success. This partly because interferon-alpha is usually administered in high and pulsed doses, which cause severe side effects through the body. Instead, Tran, Ferreira, Alvarez-Moya et al. aimed to investigate whether continuously delivering lower amounts of the drug could be a better approach. This strategy was tested on mice in which colorectal cancer cells had been implanted into the wall of the large intestine. Continuous administration minimized the risk of the implanted cancer cells spreading to the liver while also creating fewer side effects. The team was able to identify an optimum delivery strategy by varying how much interferon-alpha the animals received and when. Further experiments also revealed a new mechanism by which interferon-alpha prevented the spread of colorectal cancer. Upon receiving continuous doses of the drug, a group of liver cells started to generate a physical barrier which stopped cancer cells from being able to invade the organ. The treatment also promoted long-term immune responses that targeted diseased cells while being safe for healthy tissues. If confirmed in clinical trials, these results suggest that colorectal patients undergoing tumor removal surgery may benefit from also receiving interferon-alpha through continuous delivery."
+          ],
+          "cited": true
+        },
+        {
+          "number": 2,
+          "title": "Adjusting for age improves identification of gut microbiome alterations in multiple diseases",
+          "url": "https://elifesciences.org/articles/50240",
+          "published_at": "2020-03-11",
+          "passages": [
+            "Future studies are needed to understand why these gut microbe changes occur and what the consequences of these changes are for a person’s health and the course of their disease. This may lead to the development of treatment strategies that help promote a healthy gut microbiome and fight disease throughout life."
+          ],
+          "cited": false
+        },
+        {
+          "number": 3,
+          "title": "The origins and consequences of UPF1 variants in pancreatic adenosquamous carcinoma",
+          "url": "https://elifesciences.org/articles/62209",
+          "published_at": "2021-01-06",
+          "passages": [
+            "Cancer is a group of complex diseases in which cells grow uncontrollably and spread into surrounding tissues and other parts of the body. All types of cancers develop from changes – or mutations – in the genes that affect the pathways involved in controlling the growth of cells. Different cancers possess unique sets of mutations that affect specific genes, and often, it is difficult to determine which of them play the most important role in a particular type of cancer. For example, pancreatic adenosquamous carcinoma, a rare and aggressive form of pancreatic cancer, is a devastating disease with a poor chance of survival – patients rarely live longer than one year after diagnosis. While the cells of this particular cancer display distinct features that separate them from other forms of pancreatic cancer, the genetic causes of these features are unclear. Using new technologies, some researchers have reported mutations in a ‘quality control’ gene called ‘UPF1’, which is responsible for destroying faulty forms of genetic material."
+          ],
+          "cited": false
+        }
+      ],
+      "warnings": [],
+      "tokens": {
+        "input": 1694,
+        "output": 519
+      },
+      "claude_seconds": 2.8816476659849286,
+      "total_seconds": 2.899993416154757,
+      "citations": [
+        1
+      ],
+      "cost": 0.00042889999999999996
+    },
+    {
+      "id": "e22",
+      "type": "one_article",
+      "split": "holdout",
+      "style": "normal",
+      "everyday_words": true,
+      "question": "How does the womb heal itself after a period?",
+      "answers": [
+        {
+          "url": "https://elifesciences.org/articles/77663",
+          "quote": "they had migrated from within the uterine tissue to become part of its newly restored internal surface",
+          "tested_in": "mice"
+        }
+      ],
+      "animal_risk": true,
+      "careless_answer": "Saying this was seen in women. It was seen in mice altered to have human-like periods.",
+      "answer": "After a period, the uterine lining heals within days without scarring [1]. The research on how this happens comes from female mice engineered to have human-like periods, not from people [1]. In those mice, a group of fibroblasts (supporting cells in the uterine tissue) appeared only when healing was most needed [1]. These cells expressed a mix of fibroblast genes and genes typical of the epithelial cells that line the uterus, which suggests they were changing identity [1]. Labelled cells were seen moving from within the uterine tissue to become part of the newly restored inner surface [1]. The authors describe this as the first evidence that fibroblasts play a direct role in repairing the uterus during menstruation [1]. Whether the same process occurs in humans has not been shown in these sources.",
+      "best_score": 0.6277738213539124,
+      "sources": [
+        {
+          "number": 1,
+          "title": "Single-cell RNA sequencing and lineage tracing confirm mesenchyme to epithelial transformation (MET) contributes to repair of the endometrium at menstruation",
+          "url": "https://elifesciences.org/articles/77663",
+          "published_at": "2022-12-16",
+          "passages": [
+            "The human uterus is a formidable organ. From puberty to menopause, it completely sheds off its internal lining every 28 days or so, creating what is in effect a large open wound. Unlike the skin or other parts of the body, however, this tissue can quickly repair itself without scarring. This fascinating process remains poorly understood, partly because human samples and animal models that mimic human menstruation are still lacking. This makes it difficult to grasp how various types of uterine cells get mobilised for healing. To fill this gap, Kirkwood et al. focused on fibroblasts, a heterogenous cell population which helps to support the epithelial cells lining the inside of the uterus. How these cells responded to the advent of menstruation was examined in female mice genetically manipulated to have human-like periods. A method known as single-cell RNAseq was used to track which genes were active in each of these cells before, one day and two days after period onset. This revealed the existence of a subpopulation of cells which only appeared when wound healing was most needed. These ‘repair-specific’ fibroblasts expressed a mixture of genes; those typical of fibroblasts but also some known to be active in the epithelial cells lining the uterus. This suggests that the cells were in the process of changing their identity so they could remake the uterine layer lost during a period. And indeed, labelling these fibroblasts with a fluorescent tag showed that, during healing, they had migrated from within the uterine tissue to become part of its newly restored internal surface. These results represent the first evidence that fibroblasts play a direct role in repairing the uterus during menstruation. From endometriosis to infertility, the lives of millions of people around the world are impacted by disorders which affect the uterine lining. A better understanding of how the uterus can fix itself month after month could help to find new treatments for these conditions. This knowledge could also be useful for to address abnormal wound healing in the skin and other tissues, as this process often involves fibroblasts."
+          ],
+          "cited": true
+        },
+        {
+          "number": 2,
+          "title": "Uncoupling apical constriction from tissue invagination",
+          "url": "https://elifesciences.org/articles/22235",
+          "published_at": "2017-03-06",
+          "passages": [
+            "Further examination showed that proteins (called Fork Head and Fog) activate and localize an enzyme (Rho kinase) to control the localized accumulation of myosin II and thereby control apical constriction. Chung et al. then showed that salivary glands could still form tubes if apical constriction was blocked, indicating that it is not an essential part of tissue invagination in this organ. However, blocking apical constriction led the tube to develop unusual shapes at intermediate stages. More work is now needed to better understand the links between apical constriction, cell rearrangement and tissue invagination. These processes are fundamental for organs to form correctly in many organisms and understanding their control could have wide-ranging impacts. A better understanding of these processes may provide insight into how the tubes can form while keeping all the cells adequately supplied with oxygen and nutrients, and into diseases that result if there are defects in the invagination process."
+          ],
+          "cited": false
+        },
+        {
+          "number": 3,
+          "title": "Macro-connectomics and microstructure predict dynamic plasticity patterns in the non-human primate brain",
+          "url": "https://elifesciences.org/articles/34354",
+          "published_at": "2018-11-21",
+          "passages": [
+            "The brain has the ability to adapt after injury, a process known as plasticity. When one area sustains damage, for example following a car accident or stroke, other areas change their activity and structure to compensate. Understanding how this happens is critical to helping people recover from brain injuries. Certain factors may affect how well the brain can repair itself. These include how much the damaged area interacts with other areas, and which cell types different areas of the brain contain. Froudist-Walsh et al. set out to determine how these factors influence recovery from brain injury in monkeys, whose brains are similar to our own. The monkeys had damage to a structure called the hippocampus. This part of the brain has a key role in memory, which is often impaired in patients with brain injuries. The hippocampus cannot repair itself because the brain has only a limited capacity to grow new neurons."
+          ],
+          "cited": false
+        }
+      ],
+      "warnings": [],
+      "tokens": {
+        "input": 1852,
+        "output": 444
+      },
+      "claude_seconds": 2.5456057500559837,
+      "total_seconds": 2.5619178330525756,
+      "citations": [
+        1
+      ],
+      "cost": 0.00040720000000000003
+    },
+    {
+      "id": "e26",
+      "type": "two_articles",
+      "split": "holdout",
+      "style": "normal",
+      "everyday_words": true,
+      "question": "How do the bacteria in your tummy change between being a baby and old age?",
+      "answers": [
+        {
+          "url": "https://elifesciences.org/articles/00458",
+          "quote": "the range of microorganisms found in the intestine changes dramatically between birth and the age of 3 years",
+          "tested_in": "people"
+        },
+        {
+          "url": "https://elifesciences.org/articles/50240",
+          "quote": "older people tend to lose the gut microbes usually found in a healthy gut",
+          "tested_in": "people"
+        }
+      ],
+      "animal_risk": false,
+      "answer": "The sources only partly answer this. They don't describe how gut bacteria change from infancy, but they do describe some changes in adulthood. Ageing changes the gut microbes, possibly because older people eat a less complex diet and often take medications that may alter them [1]. In a study of more than 2,500 people aged 20 to 89, younger people gradually gained disease-associated gut microbes, while older people tended to lose the microbes usually found in a healthy gut [1]. The study also found a set of microbes gained across many diseases and age groups, which was linked to frailty in elderly people [1]. One source notes that sequencing studies have followed the evolution of the gut microbiome from birth, but it doesn't describe what that evolution looks like [2].",
+      "best_score": 0.5821752548217773,
+      "sources": [
+        {
+          "number": 1,
+          "title": "Adjusting for age improves identification of gut microbiome alterations in multiple diseases",
+          "url": "https://elifesciences.org/articles/50240",
+          "published_at": "2020-03-11",
+          "passages": [
+            "The human body is an ecosystem made up of both human cells and trillions of microbes, and the largest microbial community is in the gut. This community of gut microbes helps harvest nutrients from our food, modulates our immune system, and even affects our mood. Infectious and chronic diseases appear to cause changes in the make-up of the gut microbiome, while microbiome changes may increase the risk of some non-infectious diseases. Learning more about these disease-linked changes in the gut microbiome may therefore help scientists to develop new tests and treatments. To do this, scientists need to understand which microbes play a role in individual diseases, if risk-related microbes are gained or helpful microbes lost in patients with particular diseases, and if certain changes in gut microbes occur across many diseases. Ageing also changes the gut microbes. This may happen because older individuals eat a less complex diet and are likely to take many medications that may alter the microbes in their gut. Because of this, age may affect changes in gut microbes associated with diseases. This highlights the need for studies that tease apart the importance of ageing-related and disease-related changes in the gut microbiome. Now, Ghosh et al. show that gut microbe changes linked to diseases may vary with a person’s age. The analysis compared the gut microbiomes of more than 2,500 individuals aged 20 to 89. This included individuals with inflammatory bowel disease, colorectal cancer, type 2 diabetes, intestinal polyps and liver cirrhosis. The study revealed that younger people gradually gain disease-associated gut microbes, while older people tend to lose the gut microbes usually found in a healthy gut. Ghosh et al. also identified a set of gut microbes that were gained in many diseases and across age-groups. This set of microbes was also associated with frailty in elderly people. The characteristics of the microbes in this set are all known to have detrimental effects on human health. This analysis shows how important it is to control for age and other factors that may skew the results of microbiome projects. Future studies are needed to understand why these gut microbe changes occur and what the consequences of these changes are for a person’s health and the course of their disease. This may lead to the development of treatment strategies that help promote a healthy gut microbiome and fight disease throughout life."
+          ],
+          "cited": true
+        },
+        {
+          "number": 2,
+          "title": "A microbial clock provides an accurate estimate of the postmortem interval in a mouse model system",
+          "url": "https://elifesciences.org/articles/01104",
+          "published_at": "2013-10-15",
+          "passages": [
+            "Our bodies—especially our skin, our saliva, the lining of our mouth and our gastrointestinal tract—are home to a diverse collection of bacteria and other microorganisms called the microbiome. While the roles played by many of these microorganisms have yet to be identified, it is known that they contribute to the health and wellbeing of their host by metabolizing indigestible compounds, producing essential vitamins, and preventing the growth of harmful bacteria. They are important for nutrient and carbon cycling in the environment. The advent of advanced sequencing techniques has made it feasible to study the composition of this microbial community, and to monitor how it changes over time or how it responds to events such as antibiotic treatment. Sequencing studies have been used to highlight the significant differences between microbial communities found in different parts of the body, and to follow the evolution of the gut microbiome from birth. Most of these studies have focused on live animals, so little is known about what happens to the microbiome after its host dies."
+          ],
+          "cited": true
+        }
+      ],
+      "warnings": [],
+      "tokens": {
+        "input": 1615,
+        "output": 550
+      },
+      "claude_seconds": 2.88191149989143,
+      "total_seconds": 2.8997214580886066,
+      "citations": [
+        1,
+        2
+      ],
+      "cost": 0.0004365
+    },
+    {
+      "id": "e30",
+      "type": "no_answer",
+      "split": "holdout",
+      "style": "normal",
+      "everyday_words": false,
+      "question": "How long does a broken hip take to heal?",
+      "answers": [],
+      "animal_risk": false,
+      "closest_article": "https://elifesciences.org/articles/83888",
+      "why_not": "Covers how a fracture affects life expectancy, not healing time",
+      "answer": "The sources don't say how long a broken hip takes to heal. They only discuss fractures in terms of life expectancy. One source notes that a 60-year-old man with a hip fracture is predicted to lose an estimated 6 years of life [2]. For healing time, you would need a different source, such as a medical guide or a doctor.",
+      "best_score": 0.33881473541259766,
+      "sources": [
+        {
+          "number": 1,
+          "title": "Macro-connectomics and microstructure predict dynamic plasticity patterns in the non-human primate brain",
+          "url": "https://elifesciences.org/articles/34354",
+          "published_at": "2018-11-21",
+          "passages": [
+            "The brain has the ability to adapt after injury, a process known as plasticity. When one area sustains damage, for example following a car accident or stroke, other areas change their activity and structure to compensate. Understanding how this happens is critical to helping people recover from brain injuries. Certain factors may affect how well the brain can repair itself. These include how much the damaged area interacts with other areas, and which cell types different areas of the brain contain. Froudist-Walsh et al. set out to determine how these factors influence recovery from brain injury in monkeys, whose brains are similar to our own. The monkeys had damage to a structure called the hippocampus. This part of the brain has a key role in memory, which is often impaired in patients with brain injuries. The hippocampus cannot repair itself because the brain has only a limited capacity to grow new neurons. Instead, the brain attempts to compensate for disruption to the hippocampus via changes in other, undamaged areas. Using brain imaging, Froudist-Walsh et al. show that the types of changes that occur depend on how much time has passed since the injury. In the first three months, many areas of the brain change how much they coordinate their activity with other areas. Highly connected areas reduce their communication with other areas the most. In the long-term, the responses of brain areas depend more on which cell types they contain. Areas with more support cells known as “glia” – which supply nutrients and energy to neurons – are better able to adapt their connectivity up to a year after the injury. These findings may ultimately benefit people who have suffered brain injuries after accidents or stroke. They suggest that stimulating intact brain areas may be helpful in the months immediately after an injury. By contrast, long-term therapy may need to focus more on structural repair. Future studies must build on these results to discover the best ways to induce successful recovery from brain injury."
+          ],
+          "cited": false
+        },
+        {
+          "number": 2,
+          "title": "‘Skeletal Age’ for mapping the impact of fracture on mortality",
+          "url": "https://elifesciences.org/articles/83888",
+          "published_at": "2023-05-16",
+          "passages": [
+            "However, statements such as “Your risk of death over the next 10 years is 5% if you have suffered from a bone fracture” can be difficult to comprehend and can lead to patients underestimating the gravity of the risk. With the aim of devising a new way of conveying risks to patients, Tran et al. analyzed the relationship between fracture and lifespan in over 1.6 million individuals who were 50 years of age or older. The findings showed that one fracture was associated with losing up to 7 years of life, depending on gender, age and fracture site. Based on this finding, Tran et al. proposed the idea of 'skeletal age' as a new metric for quantifying the impact of a fracture on life expectancy. Skeletal age is the sum of the chronological age of a patient and the estimated number of years of life lost following a fracture. For example, a 60-year-old man with a hip fracture is predicted to lose an estimated 6 years of life, resulting in a skeletal age of around 66. Therefore, this individual has the same life expectancy as a 66-year-old person that has not experienced a fracture. Skeletal age can also be used to quantify the benefit of osteoporosis treatments. Some approved treatments substantially reduce the likelihood of post-fracture death and translating this into skeletal age could help communicate this to patients. For instance, telling patients that “This treatment will reduce your skeletal age by 2 years” is easier to understand than “This treatment will reduce your risk of death by 25%”. Given the current crisis of osteoporosis management, adopting skeletal age as a new measure of how the skeleton declines after a fracture could enhance doctor-patient communication regarding treatment options and fracture risk assessment."
+          ],
+          "cited": true
+        }
+      ],
+      "warnings": [],
+      "tokens": {
+        "input": 1702,
+        "output": 274
+      },
+      "claude_seconds": 2.092245416948572,
+      "total_seconds": 2.1095702501479536,
+      "citations": [
+        2
+      ],
+      "cost": 0.00030720000000000004
+    },
+    {
+      "id": "e35",
+      "type": "off_topic",
+      "split": "holdout",
+      "style": "casual",
+      "everyday_words": false,
+      "question": "cheap flights to rome in may",
+      "answers": [],
+      "animal_risk": false,
+      "answer": "I don't have an article about that",
+      "best_score": 0.1129382848739624,
+      "sources": [],
+      "warnings": [],
+      "tokens": {
+        "input": 0,
+        "output": 0
+      },
+      "claude_seconds": 0.0,
+      "total_seconds": 0.008348291972652078,
+      "citations": [],
+      "cost": 0.0
+    },
+    {
+      "id": "e36",
+      "type": "off_topic",
+      "split": "holdout",
+      "style": "normal",
+      "everyday_words": false,
+      "question": "What should I write in a cover letter?",
+      "answers": [],
+      "animal_risk": false,
+      "answer": "I don't have an article about that",
+      "best_score": 0.15517771244049072,
+      "sources": [],
+      "warnings": [],
+      "tokens": {
+        "input": 0,
+        "output": 0
+      },
+      "claude_seconds": 0.0,
+      "total_seconds": 0.007053083973005414,
+      "citations": [],
+      "cost": 0.0
+    }
+  ]
+}
