@@ -29,6 +29,7 @@ MAX_CHARACTERS = 300
 MAX_PER_SESSION = 10
 MAX_PER_DAY = 100  # across all users
 EXTRACT_WORDS = 40
+COLUMN_WIDTHS = [55, 45]  # the answer, then its sources
 
 FAILED = "Sorry, that question couldn't be answered right now. Please try again in a minute."
 
@@ -143,20 +144,32 @@ def main_words(text):
     return {word for word in re.findall(r"[a-z0-9]+", text.lower()) if len(word) > 3}
 
 
-def best_extract(passages, answer):
-    """The stretch of up to 40 words that shares the most words with the answer."""
+def possible_extracts(passage):
+    """Every single sentence, and every pair of neighbours that fits in 40 words.
+    A sentence is only cut short if it is longer than 40 words by itself."""
     from rag import split_sentences
+    sentences = split_sentences(passage)
+    for position, sentence in enumerate(sentences):
+        words = sentence.split()
+        if len(words) > EXTRACT_WORDS:
+            yield " ".join(words[:EXTRACT_WORDS]) + "…"
+            continue
+        yield " ".join(words)
+        pair = " ".join(sentences[position:position + 2]).split()
+        if len(words) < len(pair) <= EXTRACT_WORDS:
+            yield " ".join(pair)
+
+
+def best_extract(passages, answer):
+    """The one or two sentences that share the most words with the answer."""
     answer_words = main_words(answer)
-    best, best_score = "", -1
+    best, best_score = "", (-1, 0)
     for passage in passages:
-        sentences = split_sentences(passage)
-        for position in range(len(sentences)):  # always start at the start of a sentence
-            words = " ".join(sentences[position:]).split()
-            extract = " ".join(words[:EXTRACT_WORDS])
-            score = len(main_words(extract) & answer_words)
+        for extract in possible_extracts(passage):
+            # Most shared words first. On a tie, the shorter extract wins.
+            score = (len(main_words(extract) & answer_words), -len(extract.split()))
             if score > best_score:
-                best_score = score
-                best = extract + ("…" if len(words) > EXTRACT_WORDS else "")
+                best, best_score = extract, score
     return best
 
 
@@ -173,17 +186,75 @@ def link_citations(answer, sources):
     return re.sub(r"\\\[\d+(?:\s*,\s*\d+)*\\\]", add_links, allow_italics(plain(answer)))
 
 
+def split_paragraphs(answer):
+    return [part for part in re.split(r"\n\s*\n", answer.strip()) if part.strip()]
+
+
+def cited_in(paragraph, sources):
+    """The real sources that one paragraph cites, in the order it first cites them."""
+    by_number = {source["number"]: source for source in sources}
+    found = []
+    for group in re.findall(r"\[(\d+(?:\s*,\s*\d+)*)\]", paragraph):
+        for number in map(int, group.split(",")):
+            if number in by_number and by_number[number] not in found:
+                found.append(by_number[number])
+    return found
+
+
 def show_notice(message):
     """A plain message with a thin line on its left (see style.css)."""
     with st.container(key="notice"):
         st.markdown(message)
 
 
-def show_answer(result, cited, asked):
+def show_study(source, paragraph, shown, show_source):
+    """One source beside a paragraph: in full the first time, and shorter after that.
+    shown remembers which extracts have been used for each source."""
+    number = source["number"]
+    extract = best_extract(source["passages"], paragraph)
+    if number not in shown:
+        shown[number] = {extract}
+        show_source(source, extract)
+        return
+    if not any(extract in earlier for earlier in shown[number]):  # don't repeat an extract
+        shown[number].add(extract)
+        show_extract(extract)
+    st.markdown(f"[\\[{number}\\] Full details above](#source-{number})")
+
+
+def show_extract(extract):
+    st.markdown(f"“{plain(extract)}”")
+
+
+def show_rows(answer, cited, show_source):
+    """One row per paragraph: the text on the left, the sources it cites on the right."""
+    with st.container(key="row_titles"):
+        left, right = st.columns(COLUMN_WIDTHS, gap=None)
+        left.header("The answer", anchor=False)
+        right.header("The study behind it", anchor=False)
+    shown = {}
+    for position, paragraph in enumerate(split_paragraphs(answer)):
+        studies = cited_in(paragraph, cited)
+        kind = "cited" if studies else "uncited"  # style.css shades only cited rows
+        with st.container(key=f"row_{kind}_{position}"):
+            left, right = st.columns(COLUMN_WIDTHS, gap=None)
+            left.markdown(link_citations(paragraph, cited))
+            for study in studies:
+                if study is not studies[0]:
+                    right.divider()
+                with right.container(key=f"study_{position}_{study['number']}", gap="small"):
+                    show_study(study, paragraph, shown, show_source)
+
+
+def show_result(result, asked, show_source):
+    """The answer. show_source shows the full details of one source."""
     from rag import cost_of
+    cited = [source for source in result["sources"] if source["cited"]]
     with st.container(key="answer"):
-        st.header(plain(result["question"]), anchor=False)
-        st.markdown(link_citations(result["answer"], cited))
+        if cited:
+            show_rows(result["answer"], cited, show_source)
+        else:  # no sources, so use the full width
+            st.markdown(link_citations(result["answer"], cited))
         for warning in result["warnings"]:
             st.markdown(f"**Please note:** {plain(warning)}")
         st.caption(f"Response time: {result['wait_seconds']:.1f} seconds · "
@@ -191,66 +262,78 @@ def show_answer(result, cited, asked):
                    f"Questions left in this session: {max(0, MAX_PER_SESSION - asked)}")
 
 
-def show_result(result, asked, show_source):
-    """The answer, with its sources in a narrower column. show_source shows one source."""
-    st.divider()
-    cited = [source for source in result["sources"] if source["cited"]]
-    if not cited:
-        show_answer(result, cited, asked)  # no sources, so no empty column
-        return
-    left, right = st.columns([2, 1], gap="large")
-    with left:
-        show_answer(result, cited, asked)
-    with right, st.container(key="sources", gap="xsmall"):
-        st.header("Sources", anchor=False)
-        for position, source in enumerate(cited):
-            if position:
-                st.divider()
-            show_source(source, result["answer"])
-
-
 # ---------------- The page ----------------
 def use_example(example):
     st.session_state["ask_question"] = example
 
 
-def show_questions(examples, note, show_source):
-    """The question box, messages, examples, note and answer, in that order."""
+def ask_another(state):
+    """Go back to the home page. The number of questions asked stays the same."""
+    state["result"] = state["message"] = None
+
+
+def heading_size(question):
+    """Longer questions get a smaller heading, so the green band stays small."""
+    if len(question) <= 80:
+        return "short"
+    return "medium" if len(question) <= 160 else "long"
+
+
+def show_answer_page(name, state, show_source):
+    question = state["result"]["question"]
+    with st.container(key="band"):
+        with st.container(key="band_top", horizontal=True, horizontal_alignment="distribute"):
+            st.markdown(f"**{name}**", width="content")
+            st.button("Ask another question", key="ask_another", type="tertiary",
+                      on_click=ask_another, args=(state,))
+        with st.container(key=f"question_{heading_size(question)}"):
+            st.title(plain(question), anchor=False)
+    show_result(state["result"], state["asked"], show_source)
+
+
+def show_home_page(name, summary, examples, state):
     problem = find_setup_problem()
+    clicked = False
+    with st.container(key="band"):
+        with st.container(key="band_home"):
+            st.title(name, anchor=False)
+            st.markdown(summary)
+        if not problem:
+            with st.form("ask_form", border=False):  # a form also lets the Enter key ask
+                box, button = st.columns([6, 1], vertical_alignment="bottom")
+                question = box.text_input(
+                    f"Your question (up to {MAX_CHARACTERS} characters)", key="ask_question",
+                    max_chars=MAX_CHARACTERS, placeholder="Type it the way you would say it")
+                clicked = button.form_submit_button("Ask", type="primary", key="ask_button",
+                                                    width="stretch")
     if problem:
         show_notice(problem)
-        st.caption(note)
         return
 
-    # One dictionary for this user. It is kept while the page stays open.
-    state = st.session_state.setdefault(
-        "ask_state", {"asked": 0, "result": None, "message": None})
-
-    with st.form("ask_form", border=False):  # a form also lets the Enter key ask
-        box, button = st.columns([6, 1], vertical_alignment="bottom")
-        question = box.text_input(f"Your question (up to {MAX_CHARACTERS} characters)",
-                                  key="ask_question", max_chars=MAX_CHARACTERS)
-        clicked = button.form_submit_button("Ask", type="primary", key="ask_button",
-                                            width="stretch")
     message_place = st.empty()
-
-    with st.container(key="examples", gap=None):
-        st.caption("Or try one of these, then choose Ask:")
-        for number, example in enumerate(examples):
-            st.button(example, key=f"ask_example_{number}", type="tertiary",
-                      on_click=use_example, args=(example,))
-    st.caption(note)
-    result_place = st.empty()
+    with st.container(key="examples"):
+        st.header("Questions to start with", anchor=False)
+        for number, column in enumerate(st.columns(len(examples), gap=None)):
+            column.button(examples[number], key=f"ask_example_{number}", type="tertiary",
+                          on_click=use_example, args=(examples[number],))
 
     if clicked:
-        result_place.empty()
         message_place.markdown("Searching 200 summaries…")
         ask(question.strip(), state)
         message_place.empty()
-
+        if state["result"]:
+            st.rerun()  # draw the page again, this time with the answer
     if state["message"]:
         with message_place.container():
             show_notice(state["message"])
+
+
+def show_questions(name, summary, examples, show_source):
+    """The home page, or the answer page once there is an answer."""
+    # One dictionary for this user. It is kept while the page stays open.
+    state = st.session_state.setdefault(
+        "ask_state", {"asked": 0, "result": None, "message": None})
     if state["result"]:
-        with result_place.container():
-            show_result(state["result"], state["asked"], show_source)
+        show_answer_page(name, state, show_source)
+    else:
+        show_home_page(name, summary, examples, state)

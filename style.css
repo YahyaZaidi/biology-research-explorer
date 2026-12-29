@@ -1,32 +1,78 @@
 /* Only what .streamlit/config.toml can't do. */
 
-/* The page: wide enough for the answer and its sources. */
-.stMainBlockContainer { max-width: 68rem; padding-top: 3.5rem; padding-bottom: 3rem; }
-
-/* Lines of about 70 characters. */
-.st-key-answer p { max-width: 32.5rem; }
-
-/* Small print, dark enough to read easily. */
-[data-testid="stCaptionContainer"] { color: #595959; opacity: 1; }
+/* The page */
+.stMainBlockContainer { max-width: 68rem; padding-top: 0; padding-bottom: 2rem; }
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stCaptionContainer"] { color: #4A554F; opacity: 1; }
 [data-testid="stCaptionContainer"] p { font-size: 0.82rem; line-height: 1.5; }
+h1, p { overflow-wrap: anywhere; }
 
-/* Thin, light rules. */
-.stMainBlockContainer hr { border-color: #D0D0D0; margin: 1rem 0; }
+/* Full-width bands: "border-image" spreads one flat colour out to both edges. */
+.st-key-band { background: #0B4F3C; border-image: linear-gradient(#0B4F3C, #0B4F3C) fill 0 // 0 100vmax; background-clip: content-box; padding: 3.5rem 0 3rem; }
+.st-key-band h1, .st-key-band p { color: #FFFFFF; }
+.st-key-band_home p { font-size: 1.2rem; max-width: 34rem; }
+.st-key-note { background: #EEF2EE; border-image: linear-gradient(#EEF2EE, #EEF2EE) fill 0 // 0 100vmax; background-clip: content-box; padding: 1rem 0; margin-top: 1.5rem; }
+
+/* The question box and the yellow button */
+.st-key-band label p { font-weight: 600; }
+.st-key-band input { height: 3.1rem; }
+.st-key-band input::placeholder { color: #5F6662; opacity: 1; }
+[data-testid="stTextInputRootElement"] { height: auto; }
+[data-testid="InputInstructions"] { display: none; }
+.st-key-ask_button button { background: #F6CA5A; border-color: #F6CA5A; min-height: 3.2rem; }
+.st-key-ask_button button:hover, .st-key-ask_button button:active { background: #FFDB7D; border-color: #FFDB7D; }
+.st-key-ask_button button p { color: #1A1A1A; font-weight: 700; }
+
+/* The question as a heading: longer questions are smaller. */
+.st-key-band_top { margin-bottom: 1rem; }
+.st-key-band_top button { padding: 0; min-height: 0; }
+.st-key-band_top button p { font-weight: 600; text-decoration: underline; text-underline-offset: 0.25em; }
+[class*="st-key-question_"] h1 { max-width: 46rem; padding: 0; line-height: 1.2; }
+.st-key-question_short h1 { font-size: 2.3rem; }
+.st-key-question_medium h1 { font-size: 1.6rem; }
+.st-key-question_long h1 { font-size: 1.2rem; line-height: 1.4; }
 
 /* Messages: a thin line on the left. */
-.st-key-notice { border-left: 2px solid #9B1B30; padding-left: 0.9rem; }
+.st-key-notice { border-left: 3px solid #0B4F3C; padding-left: 0.9rem; margin-top: 1rem; }
 
-/* The question box: no hint on top of the text, and no accent colour when selected. */
-[data-testid="InputInstructions"] { display: none; }
-[data-testid="stTextInputRootElement"]:focus-within { border-color: #1A1A1A !important; outline: 1px solid #1A1A1A; }
+/* Examples: links in columns, with thin lines between them */
+.st-key-examples { padding: 1rem 0; }
+.st-key-examples [data-testid="stColumn"] { padding-right: 1.5rem; }
+.st-key-examples [data-testid="stColumn"] + [data-testid="stColumn"] { border-left: 1px solid #C9D1CC; padding-left: 1.5rem; }
+.st-key-examples button { padding: 0; text-align: left; justify-content: flex-start; }
+.st-key-examples button, .st-key-examples button * { white-space: normal; overflow: visible; text-overflow: clip; }
+.st-key-examples button p { color: #0B4F3C; font-weight: 500; text-decoration: underline; text-underline-offset: 0.25em; }
 
-/* Sources, like margin notes. */
-.st-key-sources p { font-size: 0.88rem; line-height: 1.5; overflow-wrap: anywhere; }
-.st-key-sources [data-testid="stCaptionContainer"] p { font-size: 0.76rem; }
+/* Answer rows: a line above each one, and a pale panel behind the sources */
+.st-key-answer { gap: 0; padding-top: 1rem; }
+.st-key-answer > [data-testid="stElementContainer"] { margin-top: 1.25rem; }
+[class*="st-key-row_cited"], [class*="st-key-row_uncited"] { border-top: 2px solid #0B4F3C; }
+[class*="st-key-row_cited"] [data-testid="stColumn"], [class*="st-key-row_uncited"] [data-testid="stColumn"] { padding: 1.5rem 2rem 1.75rem 0; }
+[class*="st-key-row_cited"] [data-testid="stColumn"]:last-child { background: #EEF2EE; padding-left: 2rem; }
+.st-key-row_titles { padding-bottom: 0.75rem; }
+.st-key-row_titles [data-testid="stColumn"]:last-child { padding-left: 2rem; }
+[class*="st-key-row_"] [data-testid="stColumn"]:first-child p { font-size: 1.18rem; font-weight: 400; line-height: 1.6; }
+[class*="st-key-study_"] p { font-size: 0.88rem; line-height: 1.5; }
+[class*="st-key-study_"] [data-testid="stCaptionContainer"] p { font-size: 0.76rem; }
+[class*="st-key-study_"] a { white-space: nowrap; }
+[class*="st-key-row_"] hr { border-color: #A9B6AE; margin: 0.75rem 0; }
+[class*="st-key-study_"] > div:has(div[id^="source-"]) { position: absolute; }  /* takes up no space */
 
-/* Examples: links that line up with the text. */
-[class*="st-key-ask_example"] button { color: #9B1B30; padding: 0; min-height: 1.75rem; text-align: left; }
-[class*="st-key-ask_example"] button:hover { text-decoration: underline; }
+/* A clear outline when moving around with the keyboard */
+a:focus-visible, button:focus-visible { outline: 3px solid #1A1A1A !important; outline-offset: 3px; }
+.st-key-band button:focus-visible, .st-key-band [data-testid="stTextInputRootElement"]:focus-within { outline: 3px solid #F6CA5A !important; outline-offset: 3px; }
+.st-key-ask_button button:focus-visible { outline-color: #FFFFFF !important; }
 
-/* A clear outline when moving around with the keyboard. */
-a:focus-visible, button:focus-visible { outline: 2px solid #1A1A1A !important; outline-offset: 2px; }
+/* Phones: each source goes under its paragraph. */
+@media (max-width: 640px) {
+  .st-key-band { padding: 3rem 0 2rem; }
+  .st-key-band_home h1 { font-size: 2.3rem; }
+  .st-key-question_short h1 { font-size: 1.7rem; }
+  .st-key-question_medium h1 { font-size: 1.3rem; }
+  .st-key-question_long h1 { font-size: 1.05rem; }
+  .st-key-row_titles { display: none; }
+  .st-key-examples [data-testid="stColumn"] + [data-testid="stColumn"] { border-left: 0; border-top: 1px solid #C9D1CC; padding: 0.75rem 0 0; margin-top: 0.75rem; }
+  [class*="st-key-row_cited"] [data-testid="stColumn"], [class*="st-key-row_uncited"] [data-testid="stColumn"] { padding: 1.25rem 0; }
+  [class*="st-key-row_uncited"] [data-testid="stColumn"]:last-child { display: none; }
+  [class*="st-key-row_cited"] [data-testid="stColumn"]:last-child { background: #EEF2EE; border-image: linear-gradient(#EEF2EE, #EEF2EE) fill 0 // 0 100vmax; background-clip: content-box; padding-left: 0; }
+}

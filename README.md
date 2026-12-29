@@ -104,7 +104,7 @@ once, so small differences may be luck. The questions, answers and grades are in
   digests. eLife and the authors don't endorse this project.
 - **Embedding model:** [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2),
   Apache 2.0. It is downloaded when needed and isn't included here.
-- **Font:** [Libre Franklin](https://github.com/googlefonts/Libre-Franklin), SIL Open Font
-  License 1.1 (see `static/LibreFranklin-OFL.txt`).
+- **Font:** [IBM Plex Sans](https://github.com/IBM/plex), SIL Open Font
+  License 1.1 (see `static/IBMPlexSans-OFL.txt`).
 
 Built with [Claude Code](https://claude.com/claude-code).

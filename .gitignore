@@ -1,5 +1,6 @@
 # Private
 .env
+.env.*
 .streamlit/secrets.toml
 
 # Made on each computer
