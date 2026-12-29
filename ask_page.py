@@ -125,7 +125,18 @@ def ask(question, state):
 def plain(text):
     """Escape special characters, so text can't add its own links, images or formatting."""
     paragraphs = [" ".join(paragraph.split()) for paragraph in text.split("\n\n")]
-    return re.sub(r"([\\`*_{}\[\]()#+\-.!|~$<>:&@])", r"\\\1", "\n\n".join(paragraphs))
+    escaped = re.sub(r"([\\`*_{}\[\]()#+\-.!|~$<>:&@])", r"\\\1", "\n\n".join(paragraphs))
+    # Streamlit turns bare web and email addresses into links. An invisible character
+    # (a "word joiner") in the middle of the address stops that.
+    return re.sub(r"(?i)(?<=http)(?=\\:)|(?<=https)(?=\\:)|(?<=www)(?=\\\.)|(?=\\@)",
+                  "\u2060", escaped)
+
+
+def allow_italics(escaped):
+    """Turn *simple words* back into italics, in text that plain() has already escaped.
+    Only letters, numbers, spaces, full stops and hyphens may be inside the asterisks."""
+    return re.sub(r"(?<![\w*])\\\*([^\W\d_](?:[^\W_]| |\\[.\-]){0,60}(?<! ))\\\*(?!\\\*|\w)",
+                  r"*\1*", escaped)
 
 
 def main_words(text):
@@ -149,20 +160,53 @@ def best_extract(passages, answer):
     return best
 
 
-def show_result(result, show_source):
-    """Show the answer. show_source is the function that shows each cited source."""
+def link_citations(answer, sources):
+    """Escape the answer, allow italics, and make real citation numbers jump to their source."""
+    real = {source["number"] for source in sources}
+
+    def add_links(match):
+        numbers = [int(number) for number in re.findall(r"\d+", match[0])]
+        if not real.issuperset(numbers):
+            return match[0]  # there is no such source, so leave it as plain text
+        return "".join(f"[\\[{number}\\]](#source-{number})" for number in numbers)
+
+    return re.sub(r"\\\[\d+(?:\s*,\s*\d+)*\\\]", add_links, allow_italics(plain(answer)))
+
+
+def show_notice(message):
+    """A plain message with a thin line on its left (see style.css)."""
+    with st.container(key="notice"):
+        st.markdown(message)
+
+
+def show_answer(result, cited, asked):
     from rag import cost_of
-    st.markdown(f"**{plain(result['question'])}**")
-    st.markdown(plain(result["answer"]))
-    for warning in result["warnings"]:
-        st.warning(plain(warning))
+    with st.container(key="answer"):
+        st.header(plain(result["question"]), anchor=False)
+        st.markdown(link_citations(result["answer"], cited))
+        for warning in result["warnings"]:
+            st.markdown(f"**Please note:** {plain(warning)}")
+        st.caption(f"Response time: {result['wait_seconds']:.1f} seconds · "
+                   f"Cost: \\${cost_of(result['tokens']):.4f} · "
+                   f"Questions left in this session: {max(0, MAX_PER_SESSION - asked)}")
+
+
+def show_result(result, asked, show_source):
+    """The answer, with its sources in a narrower column. show_source shows one source."""
+    st.divider()
     cited = [source for source in result["sources"] if source["cited"]]
-    if cited:
-        st.markdown("#### Sources")
-    for source in cited:
-        show_source(source, result["answer"])
-    st.caption(f"Response time: {result['wait_seconds']:.1f} seconds · "
-               f"Cost: \\${cost_of(result['tokens']):.4f}")
+    if not cited:
+        show_answer(result, cited, asked)  # no sources, so no empty column
+        return
+    left, right = st.columns([2, 1], gap="large")
+    with left:
+        show_answer(result, cited, asked)
+    with right, st.container(key="sources", gap="xsmall"):
+        st.header("Sources", anchor=False)
+        for position, source in enumerate(cited):
+            if position:
+                st.divider()
+            show_source(source, result["answer"])
 
 
 # ---------------- The page ----------------
@@ -170,28 +214,43 @@ def use_example(example):
     st.session_state["ask_question"] = example
 
 
-def show_questions(examples, show_source):
-    """The examples, question box, Ask button and answer."""
+def show_questions(examples, note, show_source):
+    """The question box, messages, examples, note and answer, in that order."""
     problem = find_setup_problem()
     if problem:
-        st.info(problem)
+        show_notice(problem)
+        st.caption(note)
         return
 
     # One dictionary for this user. It is kept while the page stays open.
     state = st.session_state.setdefault(
         "ask_state", {"asked": 0, "result": None, "message": None})
 
-    st.caption("Try an example, then click Ask:")
-    for number, example in enumerate(examples):
-        st.button(example, key=f"ask_example_{number}", on_click=use_example, args=(example,))
+    with st.form("ask_form", border=False):  # a form also lets the Enter key ask
+        box, button = st.columns([6, 1], vertical_alignment="bottom")
+        question = box.text_input(f"Your question (up to {MAX_CHARACTERS} characters)",
+                                  key="ask_question", max_chars=MAX_CHARACTERS)
+        clicked = button.form_submit_button("Ask", type="primary", key="ask_button",
+                                            width="stretch")
+    message_place = st.empty()
 
-    question = st.text_input("Your question", key="ask_question", max_chars=MAX_CHARACTERS)
-    if st.button("Ask", type="primary", key="ask_button"):
-        with st.spinner("Searching the articles... The first question takes a little longer."):
-            ask(question.strip(), state)
+    with st.container(key="examples", gap=None):
+        st.caption("Or try one of these, then choose Ask:")
+        for number, example in enumerate(examples):
+            st.button(example, key=f"ask_example_{number}", type="tertiary",
+                      on_click=use_example, args=(example,))
+    st.caption(note)
+    result_place = st.empty()
+
+    if clicked:
+        result_place.empty()
+        message_place.markdown("Searching 200 summaries…")
+        ask(question.strip(), state)
+        message_place.empty()
 
     if state["message"]:
-        st.warning(state["message"])
+        with message_place.container():
+            show_notice(state["message"])
     if state["result"]:
-        show_result(state["result"], show_source)
-    st.caption(f"Questions left in this session: {max(0, MAX_PER_SESSION - state['asked'])}")
+        with result_place.container():
+            show_result(state["result"], state["asked"], show_source)

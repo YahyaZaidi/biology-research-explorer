@@ -1,0 +1,32 @@
+/* Only what .streamlit/config.toml can't do. */
+
+/* The page: wide enough for the answer and its sources. */
+.stMainBlockContainer { max-width: 68rem; padding-top: 3.5rem; padding-bottom: 3rem; }
+
+/* Lines of about 70 characters. */
+.st-key-answer p { max-width: 32.5rem; }
+
+/* Small print, dark enough to read easily. */
+[data-testid="stCaptionContainer"] { color: #595959; opacity: 1; }
+[data-testid="stCaptionContainer"] p { font-size: 0.82rem; line-height: 1.5; }
+
+/* Thin, light rules. */
+.stMainBlockContainer hr { border-color: #D0D0D0; margin: 1rem 0; }
+
+/* Messages: a thin line on the left. */
+.st-key-notice { border-left: 2px solid #9B1B30; padding-left: 0.9rem; }
+
+/* The question box: no hint on top of the text, and no accent colour when selected. */
+[data-testid="InputInstructions"] { display: none; }
+[data-testid="stTextInputRootElement"]:focus-within { border-color: #1A1A1A !important; outline: 1px solid #1A1A1A; }
+
+/* Sources, like margin notes. */
+.st-key-sources p { font-size: 0.88rem; line-height: 1.5; overflow-wrap: anywhere; }
+.st-key-sources [data-testid="stCaptionContainer"] p { font-size: 0.76rem; }
+
+/* Examples: links that line up with the text. */
+[class*="st-key-ask_example"] button { color: #9B1B30; padding: 0; min-height: 1.75rem; text-align: left; }
+[class*="st-key-ask_example"] button:hover { text-decoration: underline; }
+
+/* A clear outline when moving around with the keyboard. */
+a:focus-visible, button:focus-visible { outline: 2px solid #1A1A1A !important; outline-offset: 2px; }

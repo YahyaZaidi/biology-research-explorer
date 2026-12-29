@@ -5,6 +5,7 @@
 import json
 import os
 import tempfile
+import tomllib
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -18,6 +19,7 @@ import streamlit_app
 
 ROOT = Path(__file__).parent
 APP = str(ROOT / "streamlit_app.py")
+ARTICLES = ROOT / "data" / "elife" / "articles.json"
 QUESTIONS = ROOT / "eval" / "questions.json"
 FAKE_KEY = "fake-key-for-tests"
 LONG_PASSAGE = "The robot is blue. " + "It walks on water every day. " * 60 + "SECRET ENDING."
@@ -100,13 +102,61 @@ class AppTests(unittest.TestCase):
     def test_answer_and_full_credit(self):
         text = page_text(self.ask(self.open_app()))
         for expected in ["The robot is blue", "Ana One, Ben Two, Cy Three \\(2020\\)",
-                         f"[Read the article on eLife]({URL})", "© 2020, One et al",
+                         f"[Blue \\*robots\\*]({URL})", "© 2020, One et al",
                          "[CC BY 4\\.0](https://creativecommons.org/licenses/by/4.0/)",
                          "Extract from the eLife digest", "Only the eLife digest was used",
                          "Response time", "0.0004"]:
             self.assertIn(expected, text)
         for hidden in ["Unused article", "SECRET ENDING"]:
             self.assertNotIn(hidden, text)
+
+    def test_citations_jump_only_to_real_sources(self):
+        sources = [{"number": 1}, {"number": 2}]
+        linked = ask_page.link_citations("One [1]. Both [1, 2]. Fake [7]. [x](javascript:1)", sources)
+        self.assertIn("One [\\[1\\]](#source-1)", linked)
+        self.assertIn("[\\[1\\]](#source-1)[\\[2\\]](#source-2)", linked)
+        self.assertIn("Fake \\[7\\]", linked)
+        self.assertNotIn("](javascript", linked)
+
+    def test_long_author_lists_are_shortened(self):
+        self.save_credit({**CREDIT, "authors": ["Ana One", "Ben Two", "Cy Three", "Di Four"]})
+        text = page_text(self.ask(self.open_app()))
+        self.assertIn("Ana One, Ben Two, Cy Three et al\\. \\(2020\\)", text)
+        self.assertIn(f"[All authors]({streamlit_app.CREDITS_LINK})", text)
+        self.assertNotIn("Di Four", text)
+        self.assertEqual(streamlit_app.short_authors(["A", "B", "C"]), "A, B, C")
+
+    def test_credits_file_has_every_author(self):
+        credits = (ROOT / "CREDITS.md").read_text(encoding="utf-8")
+        for article in json.loads(ARTICLES.read_text(encoding="utf-8")):
+            self.assertIn(", ".join(article["authors"]), credits)
+
+    def test_species_names_are_italic(self):
+        def show(text):
+            return ask_page.link_citations(text, [{"number": 1}])
+        self.assertEqual(show("The *M. tuberculosis* germ [1]"),
+                         "The *M\\. tuberculosis* germ [\\[1\\]](#source-1)")
+        self.assertEqual(show("(*E. coli*), *C. elegans*."), "\\(*E\\. coli*\\), *C\\. elegans*\\.")
+
+    def test_only_simple_italics_are_allowed(self):
+        for text in ["**bold**", "***both***", "2*3 and 4*5", "* a list", "*[x](https://bad.example)*",
+                     "*![x](https://bad.example/a.png)*", "*<b>x</b>*", "*`code`*", "*open",
+                     "*https://bad.example*", "*x**", "*two\n\nparagraphs*"]:
+            self.assertEqual(ask_page.link_citations(text, []), ask_page.plain(text), text)
+
+    def test_usage_statistics_are_off(self):
+        with open(ROOT / ".streamlit" / "config.toml", "rb") as file:
+            self.assertIs(tomllib.load(file)["browser"]["gatherUsageStats"], False)
+
+    def test_no_sources_column_without_sources(self):
+        self.assertIn("Sources", [h.value for h in self.ask(self.open_app()).header])
+
+        def no_article(question, loaded=None):
+            return {**fake_answer(question), "answer": rag.NO_ARTICLE, "sources": []}
+        self.api.side_effect = no_article
+        at = self.ask(self.open_app())
+        self.assertNotIn("Sources", [h.value for h in at.header])
+        self.assertEqual(len(at.columns), 2)  # only the question box and Ask button
 
     def test_unexpected_links_are_not_shown(self):
         self.save_credit({**CREDIT, "licence_url": "javascript:alert(1)"})
@@ -124,6 +174,13 @@ class AppTests(unittest.TestCase):
         safe = ask_page.plain("![x](https://bad.example/a.png) <b>hi</b> $5")
         for unsafe in ["![", "](", "https:", "<b>", " $"]:
             self.assertNotIn(unsafe, safe)
+
+    def test_bare_addresses_do_not_become_links(self):
+        # Streamlit would turn each of these into a link by itself.
+        safe = ask_page.plain("www.bad.example http://bad.example HTTPS://bad.example a@bad.example")
+        self.assertEqual(safe.count("\u2060"), 4)
+        for address in ["www\\.", "http\\:", "HTTPS\\:", "a\\@"]:
+            self.assertNotIn(address, safe)
 
     def test_examples_come_from_the_dev_questions(self):
         questions = {q["question"]: q for q in json.loads(QUESTIONS.read_text(encoding="utf-8"))}
@@ -175,7 +232,7 @@ class AppTests(unittest.TestCase):
         at = AppTest.from_file(APP, default_timeout=30)
         at.secrets[ask_page.KEY_NAME] = FAKE_KEY
         at.run()
-        self.assertEqual(len(at.info), 1)  # only the note at the top
+        self.assertEqual(len(at.text_input), 1)  # the page is ready for a question
         self.assertNotIn(FAKE_KEY, page_text(at))
 
     def check_message(self, message):

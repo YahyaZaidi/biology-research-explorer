@@ -4,6 +4,7 @@
 
 import json
 import re
+from pathlib import Path
 
 import streamlit as st
 
@@ -11,6 +12,8 @@ from ask_page import best_extract, plain, show_questions
 from library import ARTICLES_FILE
 
 NAME = "Biology Research Explorer"
+SUMMARY = ("Ask a biology question and get a short answer, with sources, "
+           "from 200 eLife research summaries.")
 NOTE = ("Answers come from 200 eLife research summaries and can be wrong. "
         "Many studies are in animals or cells. This is not medical advice.")
 DIGEST_NOTE = "Only the eLife digest was used, not the full paper. Formatting was removed."
@@ -19,6 +22,14 @@ EXAMPLES = [
     "How many years of life can you lose after breaking a bone in later life?",  # people
     "What affects when flu outbreaks start and how bad they get?",              # two articles
 ]
+
+REPO = "https://github.com/YahyaZaidi/biology-research-explorer"
+FOOTER = (f"Built by Yahya Zaidi · [GitHub]({REPO}) · "
+          "[8 of 9 unseen test questions answered correctly]"
+          f"({REPO}/blob/main/eval/results/answers.md) (graded by AI)")
+CREDITS_LINK = f"{REPO}/blob/main/CREDITS.md"
+MAX_AUTHORS = 3
+STYLE_FILE = Path(__file__).parent / "style.css"
 
 # Only links that look exactly like these are shown.
 ARTICLE_LINK = r"https://elifesciences\.org/articles/\d+"
@@ -40,26 +51,38 @@ def make_link(label, url, pattern):
     return f"[{plain(label)}]({url})" if re.fullmatch(pattern, url) else plain(label)
 
 
+def short_authors(authors):
+    """The first three authors, then "et al." if there are more."""
+    names = ", ".join(authors[:MAX_AUTHORS])
+    return names + " et al." if len(authors) > MAX_AUTHORS else names
+
+
 def show_source(source, answer):
     """Show one source with the credit that its licence asks for."""
     credit = load_credits()[source["url"]]
-    st.markdown(f"**\\[{source['number']}\\] {plain(source['title'])}**")
-    st.markdown(plain(f"{', '.join(credit['authors'])} ({source['published_at'][:4]})"))
-    details = [make_link("Read the article on eLife", source["url"], ARTICLE_LINK),
-               "Licence: " + make_link(credit["licence"], credit["licence_url"], LICENCE_LINK)]
+    number = int(source["number"])
+    st.html(f'<div id="source-{number}"></div>')  # citation numbers jump here
+    title = make_link(source["title"], source["url"], ARTICLE_LINK)
+    st.markdown(f"**:primary[\\[{number}\\]] {title}**")
+    st.markdown(plain(f"{short_authors(credit['authors'])} ({source['published_at'][:4]})"))
+    st.caption("Extract from the eLife digest")
+    st.markdown(plain(best_extract(source["passages"], answer)))
+    details = ["Licence: " + make_link(credit["licence"], credit["licence_url"], LICENCE_LINK)]
     if credit["copyright"]:
         details.append(plain(credit["copyright"]))
-    st.markdown(" · ".join(details))
-    st.caption("Extract from the eLife digest")
-    st.markdown("> " + plain(best_extract(source["passages"], answer)))
-    st.caption(DIGEST_NOTE)
+    if len(credit["authors"]) > MAX_AUTHORS:
+        details.append(f"[All authors]({CREDITS_LINK})")
+    st.caption(" · ".join(details) + "  \n" + DIGEST_NOTE)
 
 
 def main():
-    st.set_page_config(page_title=NAME, page_icon="🧬")
-    st.title(NAME)
-    st.info(NOTE)
-    show_questions(EXAMPLES, show_source)
+    st.set_page_config(page_title=NAME, layout="wide")
+    st.html(STYLE_FILE)
+    st.title(NAME, anchor=False)
+    st.markdown(SUMMARY)
+    show_questions(EXAMPLES, NOTE, show_source)
+    st.divider()
+    st.caption(FOOTER)
 
 
 if __name__ == "__main__":

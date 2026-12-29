@@ -1,0 +1,38 @@
+# The look of the page. style.css adds the few things these settings can't do.
+
+[client]
+toolbarMode = "minimal"  # hides the Deploy button
+
+[browser]
+gatherUsageStats = false  # sends no usage statistics to Streamlit
+
+[server]
+enableStaticServing = true  # lets the page use the font in static/
+
+[theme]
+base = "light"
+primaryColor = "#9B1B30"
+linkColor = "#9B1B30"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1A1A1A"
+borderColor = "#8A8A8A"
+showWidgetBorder = true
+baseRadius = "2px"
+font = "'Libre Franklin', sans-serif"
+headingFont = "'Libre Franklin', sans-serif"
+baseFontSize = 17
+headingFontSizes = ["2.25rem", "1.35rem", "1rem"]
+headingFontWeights = [700, 600, 600]
+
+[[theme.fontFaces]]
+family = "Libre Franklin"
+url = "app/static/LibreFranklin.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Libre Franklin"
+url = "app/static/LibreFranklin-Italic.woff2"
+weight = "100 900"
+style = "italic"
